@@ -217,7 +217,7 @@
 
 
   /* ---------- theme palettes ----------
-     Eight selectable hues (bluebird, vireo [default/:root], thrasher,
+     Sixteen selectable hues (bluebird, vireo [default/:root], thrasher,
      kingfisher, galah, kestrel, grackle, heron), each defined for BOTH
      light and dark appearance. Appearance is a separate axis from hue: [data-appearance
      ="dark"] toggles independently of [data-theme="..."], so dark mode
@@ -748,6 +748,550 @@
     --color-advance-bg-hover: #48565b;
     --color-map-pin: #f0a83e;}
 
+  /* ===== cardinal (light) ===== */
+  [data-theme="cardinal"]{
+    --color-bg-page: #f9f6f6;
+    --color-bg-page-alt: #efe6e7;
+    --color-surface: #fdfcfc;
+    --color-surface-alt: #f3eded;
+    --color-surface-translucent: rgba(253,252,252,0.88);
+    --color-border: #bc9fa1;
+    --color-text-primary: #361719;
+    --color-text-secondary: #5f3539;
+    --color-text-muted: #836365;
+    --color-text-faint: #a58d8f;
+    --color-text-placeholder: #b39ea0;
+    --color-text-inverse: #ffffff;
+    --color-accent: #c12532;
+    --color-accent-hover: #d93a47;
+    --color-accent-soft: #e6bcc0;
+    --color-danger: #b3123f;
+    --color-danger-dim: #7a0c2c;
+    --color-danger-bg: rgba(179,18,63,0.08);
+    --color-low-confidence: #c23a72;
+    --color-scrim-transparent: rgba(6,10,8,0);
+    --color-scrim: rgba(6,10,8,0.72);
+    --color-scrim-strong: rgba(10,16,12,0.82);
+    --color-label-badge-bg: rgba(20,20,30,0.72);
+    --color-shadow: rgba(0,0,0,0.6);
+    --color-bg-glow: rgba(193,37,50,0.07);
+    --color-bg-texture: rgba(193,37,50,0.04);
+    --color-advance-bg: #281517;
+    --color-advance-bg-hover: #3e2325;
+    --color-map-pin: #2ea8c9;}
+
+  /* ===== cardinal (dark) ===== */
+  [data-appearance="dark"][data-theme="cardinal"]{
+    --color-bg-page: #181011;
+    --color-bg-page-alt: #24191a;
+    --color-surface: #211718;
+    --color-surface-alt: #2f2223;
+    --color-surface-translucent: rgba(33,23,24,0.88);
+    --border-mix: 72%;
+    --color-border: #3b2b2c;
+    --color-text-primary: #f4f0f1;
+    --color-text-secondary: #dfc3c6;
+    --color-text-muted: #b49c9e;
+    --color-text-faint: #896c6e;
+    --color-text-placeholder: #785e60;
+    --color-text-inverse: #ffffff;
+    --color-accent: #f4717c;
+    --color-accent-hover: #f7979f;
+    --color-accent-soft: #4c2428;
+    --color-danger: #ff6b8a;
+    --color-danger-dim: #ffb4c4;
+    --color-danger-bg: rgba(255,107,138,0.14);
+    --color-low-confidence: #e07fa8;
+    --color-tier-order-dim: #d9c3f0;
+    --color-tier-family-dim: #c3d0f7;
+    --color-tier-genus-dim: #b9e8c4;
+    --color-tier-species-dim: #f5e3a3;
+    --color-scrim-transparent: rgba(0,0,0,0);
+    --color-scrim: rgba(0,0,0,0.72);
+    --color-scrim-strong: rgba(0,0,0,0.85);
+    --color-label-badge-bg: rgba(0,0,0,0.6);
+    --color-shadow: rgba(0,0,0,0.8);
+    --color-bg-glow: rgba(244,113,124,0.1);
+    --color-bg-texture: rgba(244,113,124,0.04);
+    --color-advance-bg: #5b3337;
+    --color-advance-bg-hover: #724044;}
+
+  /* ===== oriole (light) ===== */
+  [data-theme="oriole"]{
+    --color-bg-page: #f9f7f6;
+    --color-bg-page-alt: #efeae6;
+    --color-surface: #fdfcfc;
+    --color-surface-alt: #f3efed;
+    --color-surface-translucent: rgba(253,252,252,0.88);
+    --color-border: #bcac9f;
+    --color-text-primary: #362517;
+    --color-text-secondary: #5f4935;
+    --color-text-muted: #837263;
+    --color-text-faint: #a5988d;
+    --color-text-placeholder: #b3a89e;
+    --color-text-inverse: #ffffff;
+    --color-accent: #ce670d;
+    --color-accent-hover: #f07d19;
+    --color-accent-soft: #e6d0bc;
+    --color-danger: #b3123f;
+    --color-danger-dim: #7a0c2c;
+    --color-danger-bg: rgba(179,18,63,0.08);
+    --color-low-confidence: #c23a72;
+    --color-scrim-transparent: rgba(6,10,8,0);
+    --color-scrim: rgba(6,10,8,0.72);
+    --color-scrim-strong: rgba(10,16,12,0.82);
+    --color-label-badge-bg: rgba(20,20,30,0.72);
+    --color-shadow: rgba(0,0,0,0.6);
+    --color-bg-glow: rgba(206,103,13,0.07);
+    --color-bg-texture: rgba(206,103,13,0.04);
+    --color-advance-bg: #281e15;
+    --color-advance-bg-hover: #3e3023;
+    --color-map-pin: #2ea8c9;}
+
+  /* ===== oriole (dark) ===== */
+  [data-appearance="dark"][data-theme="oriole"]{
+    --color-bg-page: #181410;
+    --color-bg-page-alt: #241e19;
+    --color-surface: #211c17;
+    --color-surface-alt: #2f2822;
+    --color-surface-translucent: rgba(33,28,23,0.88);
+    --border-mix: 72%;
+    --color-border: #3b322b;
+    --color-text-primary: #f4f2f0;
+    --color-text-secondary: #dfd0c3;
+    --color-text-muted: #b4a79c;
+    --color-text-faint: #89796c;
+    --color-text-placeholder: #786a5e;
+    --color-text-inverse: #ffffff;
+    --color-accent: #f59847;
+    --color-accent-hover: #f7ae6e;
+    --color-accent-soft: #4c3724;
+    --color-danger: #ff6b8a;
+    --color-danger-dim: #ffb4c4;
+    --color-danger-bg: rgba(255,107,138,0.14);
+    --color-low-confidence: #e07fa8;
+    --color-tier-order-dim: #d9c3f0;
+    --color-tier-family-dim: #c3d0f7;
+    --color-tier-genus-dim: #b9e8c4;
+    --color-tier-species-dim: #f5e3a3;
+    --color-scrim-transparent: rgba(0,0,0,0);
+    --color-scrim: rgba(0,0,0,0.72);
+    --color-scrim-strong: rgba(0,0,0,0.85);
+    --color-label-badge-bg: rgba(0,0,0,0.6);
+    --color-shadow: rgba(0,0,0,0.8);
+    --color-bg-glow: rgba(245,152,71,0.1);
+    --color-bg-texture: rgba(245,152,71,0.04);
+    --color-advance-bg: #5b4633;
+    --color-advance-bg-hover: #725840;}
+
+  /* ===== goldfinch (light) ===== */
+  [data-theme="goldfinch"]{
+    --color-bg-page: #f9f8f6;
+    --color-bg-page-alt: #efeee6;
+    --color-surface: #fdfdfc;
+    --color-surface-alt: #f3f2ed;
+    --color-surface-translucent: rgba(253,253,252,0.88);
+    --color-border: #bcb79f;
+    --color-text-primary: #363017;
+    --color-text-secondary: #5f5835;
+    --color-text-muted: #837d63;
+    --color-text-faint: #a5a18d;
+    --color-text-placeholder: #b3af9e;
+    --color-text-inverse: #ffffff;
+    --color-accent: #ae9204;
+    --color-accent-hover: #dbb706;
+    --color-accent-soft: #e6dfbc;
+    --color-danger: #b3123f;
+    --color-danger-dim: #7a0c2c;
+    --color-danger-bg: rgba(179,18,63,0.08);
+    --color-low-confidence: #c23a72;
+    --color-scrim-transparent: rgba(6,10,8,0);
+    --color-scrim: rgba(6,10,8,0.72);
+    --color-scrim-strong: rgba(10,16,12,0.82);
+    --color-label-badge-bg: rgba(20,20,30,0.72);
+    --color-shadow: rgba(0,0,0,0.6);
+    --color-bg-glow: rgba(174,146,4,0.07);
+    --color-bg-texture: rgba(174,146,4,0.04);
+    --color-advance-bg: #282515;
+    --color-advance-bg-hover: #3e3923;
+    --color-map-pin: #2ea8c9;}
+
+  /* ===== goldfinch (dark) ===== */
+  [data-appearance="dark"][data-theme="goldfinch"]{
+    --color-bg-page: #181710;
+    --color-bg-page-alt: #242219;
+    --color-surface: #211f17;
+    --color-surface-alt: #2f2d22;
+    --color-surface-translucent: rgba(33,31,23,0.88);
+    --border-mix: 72%;
+    --color-border: #3b382b;
+    --color-text-primary: #f4f4f0;
+    --color-text-secondary: #dfdac3;
+    --color-text-muted: #b4b09c;
+    --color-text-faint: #89846c;
+    --color-text-placeholder: #78745e;
+    --color-text-inverse: #ffffff;
+    --color-accent: #f5d63d;
+    --color-accent-hover: #f7de64;
+    --color-accent-soft: #4c4524;
+    --color-danger: #ff6b8a;
+    --color-danger-dim: #ffb4c4;
+    --color-danger-bg: rgba(255,107,138,0.14);
+    --color-low-confidence: #e07fa8;
+    --color-tier-order-dim: #d9c3f0;
+    --color-tier-family-dim: #c3d0f7;
+    --color-tier-genus-dim: #b9e8c4;
+    --color-tier-species-dim: #f5e3a3;
+    --color-scrim-transparent: rgba(0,0,0,0);
+    --color-scrim: rgba(0,0,0,0.72);
+    --color-scrim-strong: rgba(0,0,0,0.85);
+    --color-label-badge-bg: rgba(0,0,0,0.6);
+    --color-shadow: rgba(0,0,0,0.8);
+    --color-bg-glow: rgba(245,214,61,0.1);
+    --color-bg-texture: rgba(245,214,61,0.04);
+    --color-advance-bg: #5b5533;
+    --color-advance-bg-hover: #726a40;}
+
+  /* ===== quetzal (light) ===== */
+  [data-theme="quetzal"]{
+    --color-bg-page: #f6f9f7;
+    --color-bg-page-alt: #e6efeb;
+    --color-surface: #fcfdfc;
+    --color-surface-alt: #edf3f0;
+    --color-surface-translucent: rgba(252,253,252,0.88);
+    --color-border: #9fbcad;
+    --color-text-primary: #173626;
+    --color-text-secondary: #355f4a;
+    --color-text-muted: #638373;
+    --color-text-faint: #8da599;
+    --color-text-placeholder: #9eb3a8;
+    --color-text-inverse: #ffffff;
+    --color-accent: #1a7045;
+    --color-accent-hover: #23955c;
+    --color-accent-soft: #bce6d1;
+    --color-danger: #b3123f;
+    --color-danger-dim: #7a0c2c;
+    --color-danger-bg: rgba(179,18,63,0.08);
+    --color-low-confidence: #c23a72;
+    --color-scrim-transparent: rgba(6,10,8,0);
+    --color-scrim: rgba(6,10,8,0.72);
+    --color-scrim-strong: rgba(10,16,12,0.82);
+    --color-label-badge-bg: rgba(20,20,30,0.72);
+    --color-shadow: rgba(0,0,0,0.6);
+    --color-bg-glow: rgba(26,112,69,0.07);
+    --color-bg-texture: rgba(26,112,69,0.04);
+    --color-advance-bg: #15281f;
+    --color-advance-bg-hover: #233e30;
+    --color-map-pin: #f4923b;}
+
+  /* ===== quetzal (dark) ===== */
+  [data-appearance="dark"][data-theme="quetzal"]{
+    --color-bg-page: #101814;
+    --color-bg-page-alt: #19241f;
+    --color-surface: #17211c;
+    --color-surface-alt: #222f29;
+    --color-surface-translucent: rgba(23,33,28,0.88);
+    --border-mix: 72%;
+    --color-border: #2b3b33;
+    --color-text-primary: #f0f4f2;
+    --color-text-secondary: #c3dfd1;
+    --color-text-muted: #9cb4a8;
+    --color-text-faint: #6c897a;
+    --color-text-placeholder: #5e786b;
+    --color-text-inverse: #ffffff;
+    --color-accent: #6ecf9e;
+    --color-accent-hover: #8cd9b2;
+    --color-accent-soft: #244c38;
+    --color-danger: #ff6b8a;
+    --color-danger-dim: #ffb4c4;
+    --color-danger-bg: rgba(255,107,138,0.14);
+    --color-low-confidence: #e07fa8;
+    --color-tier-order-dim: #d9c3f0;
+    --color-tier-family-dim: #c3d0f7;
+    --color-tier-genus-dim: #b9e8c4;
+    --color-tier-species-dim: #f5e3a3;
+    --color-scrim-transparent: rgba(0,0,0,0);
+    --color-scrim: rgba(0,0,0,0.72);
+    --color-scrim-strong: rgba(0,0,0,0.85);
+    --color-label-badge-bg: rgba(0,0,0,0.6);
+    --color-shadow: rgba(0,0,0,0.8);
+    --color-bg-glow: rgba(110,207,158,0.1);
+    --color-bg-texture: rgba(110,207,158,0.04);
+    --color-advance-bg: #335b47;
+    --color-advance-bg-hover: #407259;}
+
+  /* ===== mallard (light) ===== */
+  [data-theme="mallard"]{
+    --color-bg-page: #f6f9f8;
+    --color-bg-page-alt: #e6efee;
+    --color-surface: #fcfdfd;
+    --color-surface-alt: #edf3f2;
+    --color-surface-translucent: rgba(252,253,253,0.88);
+    --color-border: #9fbcb7;
+    --color-text-primary: #173630;
+    --color-text-secondary: #355f58;
+    --color-text-muted: #63837d;
+    --color-text-faint: #8da5a1;
+    --color-text-placeholder: #9eb3af;
+    --color-text-inverse: #ffffff;
+    --color-accent: #0e816d;
+    --color-accent-hover: #13aa91;
+    --color-accent-soft: #bce6df;
+    --color-danger: #b3123f;
+    --color-danger-dim: #7a0c2c;
+    --color-danger-bg: rgba(179,18,63,0.08);
+    --color-low-confidence: #c23a72;
+    --color-scrim-transparent: rgba(6,10,8,0);
+    --color-scrim: rgba(6,10,8,0.72);
+    --color-scrim-strong: rgba(10,16,12,0.82);
+    --color-label-badge-bg: rgba(20,20,30,0.72);
+    --color-shadow: rgba(0,0,0,0.6);
+    --color-bg-glow: rgba(14,129,109,0.07);
+    --color-bg-texture: rgba(14,129,109,0.04);
+    --color-advance-bg: #152825;
+    --color-advance-bg-hover: #233e39;
+    --color-map-pin: #f4923b;}
+
+  /* ===== mallard (dark) ===== */
+  [data-appearance="dark"][data-theme="mallard"]{
+    --color-bg-page: #101817;
+    --color-bg-page-alt: #192422;
+    --color-surface: #17211f;
+    --color-surface-alt: #222f2d;
+    --color-surface-translucent: rgba(23,33,31,0.88);
+    --border-mix: 72%;
+    --color-border: #2b3b38;
+    --color-text-primary: #f0f4f4;
+    --color-text-secondary: #c3dfda;
+    --color-text-muted: #9cb4b0;
+    --color-text-faint: #6c8984;
+    --color-text-placeholder: #5e7874;
+    --color-text-inverse: #ffffff;
+    --color-accent: #54d4bf;
+    --color-accent-hover: #74dccb;
+    --color-accent-soft: #244c45;
+    --color-danger: #ff6b8a;
+    --color-danger-dim: #ffb4c4;
+    --color-danger-bg: rgba(255,107,138,0.14);
+    --color-low-confidence: #e07fa8;
+    --color-tier-order-dim: #d9c3f0;
+    --color-tier-family-dim: #c3d0f7;
+    --color-tier-genus-dim: #b9e8c4;
+    --color-tier-species-dim: #f5e3a3;
+    --color-scrim-transparent: rgba(0,0,0,0);
+    --color-scrim: rgba(0,0,0,0.72);
+    --color-scrim-strong: rgba(0,0,0,0.85);
+    --color-label-badge-bg: rgba(0,0,0,0.6);
+    --color-shadow: rgba(0,0,0,0.8);
+    --color-bg-glow: rgba(84,212,191,0.1);
+    --color-bg-texture: rgba(84,212,191,0.04);
+    --color-advance-bg: #335b55;
+    --color-advance-bg-hover: #40726a;}
+
+  /* ===== fairywren (light) ===== */
+  [data-theme="fairywren"]{
+    --color-bg-page: #f6f8f9;
+    --color-bg-page-alt: #e6ecef;
+    --color-surface: #fcfdfd;
+    --color-surface-alt: #edf0f3;
+    --color-surface-translucent: rgba(252,253,253,0.88);
+    --color-border: #9fb1bc;
+    --color-text-primary: #172a36;
+    --color-text-secondary: #354f5f;
+    --color-text-muted: #637683;
+    --color-text-faint: #8d9ca5;
+    --color-text-placeholder: #9eabb3;
+    --color-text-inverse: #ffffff;
+    --color-accent: #0c78bb;
+    --color-accent-hover: #0f94e6;
+    --color-accent-soft: #bcd6e6;
+    --color-danger: #b3123f;
+    --color-danger-dim: #7a0c2c;
+    --color-danger-bg: rgba(179,18,63,0.08);
+    --color-low-confidence: #c23a72;
+    --color-scrim-transparent: rgba(6,10,8,0);
+    --color-scrim: rgba(6,10,8,0.72);
+    --color-scrim-strong: rgba(10,16,12,0.82);
+    --color-label-badge-bg: rgba(20,20,30,0.72);
+    --color-shadow: rgba(0,0,0,0.6);
+    --color-bg-glow: rgba(12,120,187,0.07);
+    --color-bg-texture: rgba(12,120,187,0.04);
+    --color-advance-bg: #152128;
+    --color-advance-bg-hover: #23343e;
+    --color-map-pin: #f4923b;}
+
+  /* ===== fairywren (dark) ===== */
+  [data-appearance="dark"][data-theme="fairywren"]{
+    --color-bg-page: #101518;
+    --color-bg-page-alt: #192024;
+    --color-surface: #171d21;
+    --color-surface-alt: #222a2f;
+    --color-surface-translucent: rgba(23,29,33,0.88);
+    --border-mix: 72%;
+    --color-border: #2b353b;
+    --color-text-primary: #f0f3f4;
+    --color-text-secondary: #c3d4df;
+    --color-text-muted: #9cabb4;
+    --color-text-faint: #6c7e89;
+    --color-text-placeholder: #5e6e78;
+    --color-text-inverse: #ffffff;
+    --color-accent: #55b5f1;
+    --color-accent-hover: #7bc6f4;
+    --color-accent-soft: #243d4c;
+    --color-danger: #ff6b8a;
+    --color-danger-dim: #ffb4c4;
+    --color-danger-bg: rgba(255,107,138,0.14);
+    --color-low-confidence: #e07fa8;
+    --color-tier-order-dim: #d9c3f0;
+    --color-tier-family-dim: #c3d0f7;
+    --color-tier-genus-dim: #b9e8c4;
+    --color-tier-species-dim: #f5e3a3;
+    --color-scrim-transparent: rgba(0,0,0,0);
+    --color-scrim: rgba(0,0,0,0.72);
+    --color-scrim-strong: rgba(0,0,0,0.85);
+    --color-label-badge-bg: rgba(0,0,0,0.6);
+    --color-shadow: rgba(0,0,0,0.8);
+    --color-bg-glow: rgba(85,181,241,0.1);
+    --color-bg-texture: rgba(85,181,241,0.04);
+    --color-advance-bg: #334c5b;
+    --color-advance-bg-hover: #405f72;}
+
+  /* ===== roller (light) ===== */
+  [data-theme="roller"]{
+    --color-bg-page: #f8f6f9;
+    --color-bg-page-alt: #ede6ef;
+    --color-surface: #fdfcfd;
+    --color-surface-alt: #f1edf3;
+    --color-surface-translucent: rgba(253,252,253,0.88);
+    --color-border: #b59fbc;
+    --color-text-primary: #2e1736;
+    --color-text-secondary: #54355f;
+    --color-text-muted: #7b6383;
+    --color-text-faint: #9f8da5;
+    --color-text-placeholder: #ae9eb3;
+    --color-text-inverse: #ffffff;
+    --color-accent: #9342ae;
+    --color-accent-hover: #a85cc1;
+    --color-accent-soft: #dbbce6;
+    --color-danger: #b3123f;
+    --color-danger-dim: #7a0c2c;
+    --color-danger-bg: rgba(179,18,63,0.08);
+    --color-low-confidence: #c23a72;
+    --color-scrim-transparent: rgba(6,10,8,0);
+    --color-scrim: rgba(6,10,8,0.72);
+    --color-scrim-strong: rgba(10,16,12,0.82);
+    --color-label-badge-bg: rgba(20,20,30,0.72);
+    --color-shadow: rgba(0,0,0,0.6);
+    --color-bg-glow: rgba(147,66,174,0.07);
+    --color-bg-texture: rgba(147,66,174,0.04);
+    --color-advance-bg: #231528;
+    --color-advance-bg-hover: #37233e;
+    --color-map-pin: #f4923b;}
+
+  /* ===== roller (dark) ===== */
+  [data-appearance="dark"][data-theme="roller"]{
+    --color-bg-page: #161018;
+    --color-bg-page-alt: #211924;
+    --color-surface: #1f1721;
+    --color-surface-alt: #2c222f;
+    --color-surface-translucent: rgba(31,23,33,0.88);
+    --border-mix: 72%;
+    --color-border: #372b3b;
+    --color-text-primary: #f3f0f4;
+    --color-text-secondary: #d8c3df;
+    --color-text-muted: #ae9cb4;
+    --color-text-faint: #826c89;
+    --color-text-placeholder: #725e78;
+    --color-text-inverse: #ffffff;
+    --color-accent: #c985e0;
+    --color-accent-hover: #d8a5e9;
+    --color-accent-soft: #42244c;
+    --color-danger: #ff6b8a;
+    --color-danger-dim: #ffb4c4;
+    --color-danger-bg: rgba(255,107,138,0.14);
+    --color-low-confidence: #e07fa8;
+    --color-tier-order-dim: #d9c3f0;
+    --color-tier-family-dim: #c3d0f7;
+    --color-tier-genus-dim: #b9e8c4;
+    --color-tier-species-dim: #f5e3a3;
+    --color-scrim-transparent: rgba(0,0,0,0);
+    --color-scrim: rgba(0,0,0,0.72);
+    --color-scrim-strong: rgba(0,0,0,0.85);
+    --color-label-badge-bg: rgba(0,0,0,0.6);
+    --color-shadow: rgba(0,0,0,0.8);
+    --color-bg-glow: rgba(201,133,224,0.1);
+    --color-bg-texture: rgba(201,133,224,0.04);
+    --color-advance-bg: #51335b;
+    --color-advance-bg-hover: #664072;}
+
+  /* ===== hummingbird (light) ===== */
+  [data-theme="hummingbird"]{
+    --color-bg-page: #f9f6f8;
+    --color-bg-page-alt: #efe6ed;
+    --color-surface: #fdfcfd;
+    --color-surface-alt: #f3edf1;
+    --color-surface-translucent: rgba(253,252,253,0.88);
+    --color-border: #bc9fb5;
+    --color-text-primary: #36172e;
+    --color-text-secondary: #5f3554;
+    --color-text-muted: #83637b;
+    --color-text-faint: #a58d9f;
+    --color-text-placeholder: #b39eae;
+    --color-text-inverse: #ffffff;
+    --color-accent: #b0218c;
+    --color-accent-hover: #d629ab;
+    --color-accent-soft: #e6bcdb;
+    --color-danger: #b3123f;
+    --color-danger-dim: #7a0c2c;
+    --color-danger-bg: rgba(179,18,63,0.08);
+    --color-low-confidence: #c23a72;
+    --color-scrim-transparent: rgba(6,10,8,0);
+    --color-scrim: rgba(6,10,8,0.72);
+    --color-scrim-strong: rgba(10,16,12,0.82);
+    --color-label-badge-bg: rgba(20,20,30,0.72);
+    --color-shadow: rgba(0,0,0,0.6);
+    --color-bg-glow: rgba(176,33,140,0.07);
+    --color-bg-texture: rgba(176,33,140,0.04);
+    --color-advance-bg: #281523;
+    --color-advance-bg-hover: #3e2337;
+    --color-map-pin: #f4923b;}
+
+  /* ===== hummingbird (dark) ===== */
+  [data-appearance="dark"][data-theme="hummingbird"]{
+    --color-bg-page: #181016;
+    --color-bg-page-alt: #241921;
+    --color-surface: #21171f;
+    --color-surface-alt: #2f222c;
+    --color-surface-translucent: rgba(33,23,31,0.88);
+    --border-mix: 72%;
+    --color-border: #3b2b37;
+    --color-text-primary: #f4f0f3;
+    --color-text-secondary: #dfc3d8;
+    --color-text-muted: #b49cae;
+    --color-text-faint: #896c82;
+    --color-text-placeholder: #785e72;
+    --color-text-inverse: #ffffff;
+    --color-accent: #e774ca;
+    --color-accent-hover: #ed97d7;
+    --color-accent-soft: #4c2442;
+    --color-danger: #ff6b8a;
+    --color-danger-dim: #ffb4c4;
+    --color-danger-bg: rgba(255,107,138,0.14);
+    --color-low-confidence: #e07fa8;
+    --color-tier-order-dim: #d9c3f0;
+    --color-tier-family-dim: #c3d0f7;
+    --color-tier-genus-dim: #b9e8c4;
+    --color-tier-species-dim: #f5e3a3;
+    --color-scrim-transparent: rgba(0,0,0,0);
+    --color-scrim: rgba(0,0,0,0.72);
+    --color-scrim-strong: rgba(0,0,0,0.85);
+    --color-label-badge-bg: rgba(0,0,0,0.6);
+    --color-shadow: rgba(0,0,0,0.8);
+    --color-bg-glow: rgba(231,116,202,0.1);
+    --color-bg-texture: rgba(231,116,202,0.04);
+    --color-advance-bg: #5b3351;
+    --color-advance-bg-hover: #724066;}
+
   *{ box-sizing: border-box;}
   html,body{ margin:0; padding:0;}
 
@@ -1094,7 +1638,49 @@
     color: var(--color-accent);
     margin: 0;}
 
-  /* ---------- info popover (the "?" beside "Guess that bird!") ---------- */
+  /* ---------- title + "?" button ---------- */
+  .title-wrap{ display: flex; align-items: center; gap: 10px; flex: 0 0 auto;}
+  .howto-btn{
+    all: unset; box-sizing: border-box; width: 24px; height: 24px; border-radius: 50%;
+    border: 1.6px solid var(--color-text-muted); color: var(--color-text-muted);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; font-weight: 700; line-height: 1; cursor: pointer; flex: 0 0 auto;
+    transition: border-color 0.15s, color 0.15s, background 0.15s;}
+  .howto-btn:hover, .howto-btn:focus-visible{ border-color: var(--color-accent); color: var(--color-accent);}
+  .howto-btn:focus-visible{ outline: 2px solid var(--color-accent); outline-offset: 2px;}
+
+  /* ---------- "How to play" modal ---------- */
+  html.howto-open, html.howto-open body{ overflow: hidden;}
+  .howto-root{
+    position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center;
+    padding: 20px; visibility: hidden; pointer-events: none; transition: visibility 0s linear 0.25s;}
+  .howto-root.open{ visibility: visible; pointer-events: auto; transition-delay: 0s;}
+  .howto-scrim{
+    position: absolute; inset: 0; background: var(--color-scrim-strong, rgba(0,0,0,0.6));
+    opacity: 0; transition: opacity 0.25s ease;}
+  .howto-root.open .howto-scrim{ opacity: 1;}
+  .howto-dialog{
+    position: relative; width: min(680px, 100%); max-height: min(88dvh, 820px); overflow-y: auto; outline: none;
+    background: var(--color-surface); color: var(--color-text-primary);
+    border: 1px solid color-mix(in srgb, var(--color-border) var(--border-mix, 55%), var(--color-bg-page));
+    border-radius: 18px; box-shadow: 0 24px 70px rgba(0,0,0,0.38);
+    padding: 36px clamp(22px, 5vw, 48px) 40px;
+    opacity: 0; transform: translateY(12px) scale(0.97); transition: opacity 0.25s ease, transform 0.25s ease;}
+  .howto-root.open .howto-dialog{ opacity: 1; transform: none;}
+  .howto-close{ position: absolute; top: 14px; right: 14px;}
+  .howto-title{
+    margin: 0 0 22px; padding-right: 44px; color: var(--color-accent);
+    font-family: var(--font-display); font-weight: 400; font-style: italic; letter-spacing: -0.01em;
+    font-size: clamp(30px, 4.4vw, 40px); line-height: 1.1; text-transform: none;}
+  .howto-body p{
+    margin: 0 0 16px; font-size: 16px; line-height: 1.7; text-align: justify; hyphens: auto;
+    color: var(--color-text-muted);}
+  .howto-body p:last-child{ margin-bottom: 0;}
+  .howto-body b{ color: var(--color-text-primary);}
+  .howto-body .info-sound-icon, .howto-body .info-pick-icon{ width: 20px; height: 20px;}
+  .howto-body .info-pick-icon{ padding: 3px;}
+
+  /* ---------- info popover (now only the ladder's eye tooltip) ---------- */
   .info-wrap{
     position: relative;
     display: inline-flex;
@@ -1112,43 +1698,43 @@
     align-items: center;
     justify-content: center;
     line-height: 1;
-    cursor: pointer;
+    cursor: help;
     transition: border-color 0.15s, color 0.15s, background 0.15s;}
   .info-btn:hover, .info-btn:focus-visible{
     border-color: var(--color-accent);
     color: var(--color-accent);
     outline: none;}
-  .info-wrap.open .info-btn{
-    background: var(--color-accent);
-    border-color: var(--color-accent);
-    color: var(--color-text-inverse);}
+  .info-btn.info-btn-eye{ width: 24px; height: 24px; border: 0; border-radius: 50%;}
+  .info-btn-eye svg{ width: 18px; height: 18px; display: block;}
+  .info-wrap[hidden]{ display: none;}
   .info-popover{
     position: absolute;
-    top: calc(100% + 10px);
+    bottom: calc(100% + 8px);
     left: 0;
     width: max-content;
     max-width: 300px;
     background: var(--color-surface);
     border: 1px solid color-mix(in srgb, var(--color-border) var(--border-mix, 55%), var(--color-bg-page));
-    border-radius: var(--radius);
+    border-radius: 12px;
     box-shadow: 0 10px 28px var(--color-shadow);
-    padding: 13px 15px;
+    padding: 9px 12px;
     opacity: 0;
-    transform: translateY(-4px) scale(0.98);
+    transform: translateY(4px) scale(0.98);
     pointer-events: none;
     transition: opacity 0.15s ease, transform 0.15s ease;
-    transform-origin: top left;
+    transform-origin: bottom left;
     z-index: 8;}
-  .info-wrap.open .info-popover{
+  .info-wrap:hover .info-popover,
+  .info-wrap:focus-within .info-popover{
     opacity: 1;
-    transform: translateY(0) scale(1);
-    pointer-events: auto;}
+    transform: translateY(0) scale(1);}
   .info-popover-label{
     color: var(--color-accent);
     margin: 0 0 7px;}
   .info-popover p{
     margin: 0 0 9px;
     line-height: 1.6;
+    text-align: justify;
     color: var(--color-text-muted);}
   .info-popover p:last-child{ margin-bottom: 0;}
   .info-popover b{ color: var(--color-text-primary);}
@@ -1178,9 +1764,6 @@
     background: transparent;
     color: var(--color-text-muted);}
   .info-pick-icon svg{ width: 100%; height: 100%; display: block;}
-  @media (max-width: 560px){
-    .info-popover{ left: auto; right: 0; transform-origin: top right;}
-  }
 
   .guess-row{
     display:flex;
@@ -1556,7 +2139,8 @@
     border: 1px solid var(--chip-c);
     background: var(--chip-bg);
     color: var(--chip-dim);
-    font-weight: 600;
+    font-size: 15px;
+    font-weight: 500;
     line-height: 1.25;
     text-transform: none;
     letter-spacing: normal;
@@ -1597,8 +2181,8 @@
   .crumb-chip.tier-family{ --chip-c: var(--color-tier-family); --chip-bg: var(--color-tier-family-bg); --chip-dim: var(--color-tier-family-dim);}
   .crumb-chip.tier-genus{ --chip-c: var(--color-tier-genus); --chip-bg: var(--color-tier-genus-bg); --chip-dim: var(--color-tier-genus-dim);}
   .crumb-name{ font-family: var(--font-latin); font-style: italic; font-weight: 400; letter-spacing: normal;}
-  .crumb-cname{ font-weight: 400; opacity: 0.85;}
-  .crumb-cname::before{ content: "·"; margin-right: 6px; opacity: 0.7;}
+  .crumb-cname{ font-weight: 600;}
+  .crumb-cname + .crumb-name::before{ content: "·"; margin: 0 6px; opacity: 0.7; font-style: normal;}
   .crumb-chip.tier-species{ --chip-c: var(--color-tier-species); --chip-bg: var(--color-tier-species-bg); --chip-dim: var(--color-tier-species-dim);}
   .crumb-chip.tier-none{ --chip-c: var(--color-border); --chip-bg: var(--color-bg-page-alt); --chip-dim: var(--color-text-secondary);}
   /* horizontal slack so hit-highlight glows aren't clipped while a rung folds */
@@ -2130,6 +2714,40 @@
   .theme-swatch:hover{ transform: scale(1.06);}
   .theme-swatch.is-active{ border-color: var(--color-accent);}
   .swatch-half{ flex: 1 1 50%; display: block;}
+  /* Both halves follow the light / dark appearance: left = that theme's page
+     background, right = its accent (each set per button via --l-* / --d-*). */
+  .theme-swatch .swatch-a{ background: var(--l-bg);}
+  .theme-swatch .swatch-b{ background: var(--l-ac);}
+  [data-appearance="dark"] .theme-swatch .swatch-a{ background: var(--d-bg);}
+  [data-appearance="dark"] .theme-swatch .swatch-b{ background: var(--d-ac);}
+
+  /* Hovering a swatch previews the theme live: the sheet's other content and the
+     dimming scrim vanish, leaving only the swatches (on a small backing) and a
+     bird photo card just below the sheet. */
+  .settings-root.open.previewing .settings-scrim{ opacity: 0;}
+  .settings-root.previewing .settings-sheet{
+    visibility: hidden; background: transparent; border-color: transparent; box-shadow: none;}
+  .settings-root.previewing .theme-menu{
+    visibility: visible; background: var(--color-surface); border-radius: 8px;
+    box-shadow: 0 0 0 6px var(--color-surface), 0 6px 24px var(--color-shadow);}
+  .theme-preview{
+    position: fixed; left: 0; top: 0; width: 0; height: 0;
+    border-radius: 12px; overflow: hidden; pointer-events: none;
+    background: var(--color-bg-page-alt);
+    border: 3px solid var(--color-accent);
+    box-shadow: 0 12px 40px var(--color-shadow);
+    opacity: 0; transform: translateY(-4px);
+    transition: opacity 0.15s ease, transform 0.15s ease;}
+  .theme-preview.show{ opacity: 1; transform: none;}
+  .theme-preview img{
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; display: block; opacity: 0;}
+  .theme-preview img.on{ opacity: 1;}
+  .theme-preview-label{
+    position: absolute; left: 10px; bottom: 10px; z-index: 1;
+    background: var(--color-label-badge-bg); backdrop-filter: blur(3px);
+    color: var(--color-text-inverse); padding: 5px 9px; border-radius: var(--radius);}
+  .theme-preview-label i{ opacity: 0.75; margin-left: 5px;}
   .appearance-row{
     display: flex;
     align-items: center;
@@ -2312,7 +2930,7 @@
   .region-input-wrap{ display: flex;}
   .obs-settings-row .region-row input{
     width: 100% !important; min-width: 0; max-width: none; min-height: 40px; padding: 6px 10px;}
-  .region-suggest{ min-width: 0; width: 100%; max-width: none;}
+  .region-suggest{ min-width: 240px; width: max-content; max-width: min(360px, calc(100vw - 48px));}
   .rarity-row{ flex-wrap: nowrap;}
   .obs-settings-row .rarity-row .rarity-number, .rarity-number{ min-height: 38px; width: 52px; min-width: 0;}
   .rarity-row .diff-end{ display: none;}
@@ -2400,8 +3018,7 @@
        looked thinner than Guess. Keep both buttons' type identical in every state. */
     .guess-row #advanceBtn:disabled{ }
     .info-btn{ width: 30px; height: 30px;}
-    .info-popover{ position: fixed; left: 12px; right: 12px; top: calc(10px + env(safe-area-inset-top, 0px));
-      width: auto; max-width: none; max-height: 76vh; max-height: 76dvh; overflow-y: auto;}
+    .info-btn.info-btn-eye{ width: 30px; height: 30px;}
 
     .ladder-card{ padding: 10px 2px 4px;}
     .similar-grid{ gap: 10px;}
@@ -2528,7 +3145,7 @@
   .settings-head h2{
     font-size: var(--fs-panel-heading);
     font-weight: 600;
-    letter-spacing: var(--ls-caps);
+    letter-spacing: 0.03em;
     text-transform: uppercase;
   }
 
@@ -2557,7 +3174,7 @@
   /* ---------- guess panel ---------- */
   .info-btn{ font-size: var(--fs-info-icon); font-weight: 700; }
   .info-popover{ font-weight: 400; }
-  .info-popover p{ font-size: var(--fs-popover-text); line-height: 1.6; }
+  .info-popover p{ font-size: var(--fs-popover-text); line-height: 1.5; }
   .guess-row input{ font-size: var(--fs-input); font-weight: 400; }
   .hint{ font-size: var(--fs-hint); }
   .feed li{ font-size: var(--fs-feed); }
@@ -2626,15 +3243,24 @@
   @media (max-width: 860px){
     :root{ --fs-brand: 26px; --fs-field: 16px; }
   }
+  /* Rarity label: fixed width + no wrapping, so changing text while dragging
+     ("Backyard" -> "Very Rare") can't resize the slider or shift its thumb. */
+  .obs-settings-row .rarity-row .diff-label,
+  .rarity-row .diff-label{
+    flex: 0 0 80px; width: 80px; min-width: 80px;
+    white-space: nowrap; text-align: right;}
 </style>
 </head>
 <body>
 <div class="wrap">
 
   <header class="header-bar">
-    <h1 class="app-title"><em id="appTitlePrefix">Av</em><b>ID</b></h1>
+    <div class="title-wrap">
+      <h1 class="app-title"><em id="appTitlePrefix">Av</em><b>ID</b></h1>
+    </div>
 
     <div class="header-actions">
+      <button type="button" class="howto-btn" id="infoBtn" aria-haspopup="dialog" aria-controls="howtoRoot" aria-label="How to play">?</button>
       <button type="button" class="region-chip" id="regionChip" aria-haspopup="dialog" aria-controls="settingsRoot" title="Region — click to change">
         <svg class="region-chip-pin" id="regionChipPin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
         <span class="region-chip-flag" id="regionChipFlag" aria-hidden="true"></span>
@@ -2738,18 +3364,7 @@
       <div class="card guess-panel">
         <div class="guess-heading-row">
           <h2 id="guessHeading">Guess that bird!</h2>
-          <span class="info-wrap" id="infoWrap">
-            <button type="button" class="info-btn" id="infoBtn" aria-haspopup="dialog" aria-expanded="false" aria-label="About AvID" title="About AvID">?</button>
-            <div class="info-popover" id="infoPopover" role="dialog" aria-hidden="true" aria-labelledby="infoBtn">
-              <div class="info-popover-label">How to play</div>
-              <p><b><i id="infoTitlePrefix">Av</i>ID</b> (<span id="infoFullName">Aves Identifier</span>) uses citizen science observations of <span id="infoPlural1">birds</span> around the world to test your field knowledge skills.</p>
-              <p>Look at the image, and <span class="info-sound-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9v6h4l5 5V4L8 9H4z"></path><g class="sound-icon-waves"><path d="M16.5 8.5a5 5 0 0 1 0 7" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"></path><path d="M19 6a9 9 0 0 1 0 12" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"></path></g></svg></span> <b>listen</b> to the <span id="infoNounListen">bird</span> <span id="infoSoundWord">calls</span>, then guess the species!</p>
-              <p>You can use common names or scientific nomenclature. It's okay if you don't know — try to get as close as possible on the taxonomic tree. You can use the <span class="info-pick-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="5.5" height="5.5" rx="1"></rect><rect x="9.25" y="2" width="5.5" height="5.5" rx="1"></rect><rect x="16.5" y="2" width="5.5" height="5.5" rx="1"></rect><rect x="2" y="9.25" width="5.5" height="5.5" rx="1"></rect><rect x="9.25" y="9.25" width="5.5" height="5.5" rx="1"></rect><rect x="16.5" y="9.25" width="5.5" height="5.5" rx="1"></rect><rect x="2" y="16.5" width="5.5" height="5.5" rx="1"></rect><rect x="9.25" y="16.5" width="5.5" height="5.5" rx="1"></rect><rect x="16.5" y="16.5" width="5.5" height="5.5" rx="1"></rect></svg></span> <b>pick me</b> button to pick the right <span id="infoNounPick">bird</span> by matching it to a picture.</p>
-              <p>You can practice in your own backyard by narrowing the <b>region</b>, or focus on a specific branch of the tree by selecting the <b>mode</b>.</p>
-              <p>Increasing the <b>rarity</b> will increase your chances of encountering rare <span id="infoPlural2">birds</span>.</p>
-            </div>
-          </span>
-        </div>
+                  </div>
         <div class="guess-row">
           <input type="text" id="guessInput" placeholder=" " autocomplete="off" disabled>
           <button class="primary" id="guessBtn" disabled>Guess</button>
@@ -2762,7 +3377,17 @@
       </div>
 
       <div class="card ladder-card">
-        <h2>Taxonomic ladder</h2>
+        <div class="guess-heading-row ladder-heading-row">
+          <h2>Taxonomic ladder</h2>
+          <span class="info-wrap" id="ladderInfoTip" hidden>
+            <button type="button" class="info-btn info-btn-eye" aria-label="Hover over each rank to view images" aria-describedby="ladderInfoPopover">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+            <div class="info-popover" id="ladderInfoPopover" role="tooltip">
+              <p>Hover over each rank to view images</p>
+            </div>
+          </span>
+        </div>
         <div class="best-line" id="bestLine"></div>
         <div class="ladder" id="ladder"></div>
         
@@ -2774,8 +3399,24 @@
     </div>
   </main>
 
+  <div class="howto-root" id="howtoRoot" aria-hidden="true">
+    <div class="howto-scrim" id="howtoScrim"></div>
+    <div class="howto-dialog" id="howtoDialog" role="dialog" aria-modal="true" aria-labelledby="howtoTitle" tabindex="-1">
+      <button type="button" class="settings-close howto-close" id="howtoClose" aria-label="Close">&times;</button>
+      <h2 class="howto-title" id="howtoTitle">How to play</h2>
+      <div class="howto-body">
+        <p><b><i id="infoTitlePrefix">Av</i>ID</b> (<span id="infoFullName">Aves Identifier</span>) uses citizen science observations of <span id="infoPlural1">birds</span> around the world to test your field knowledge skills.</p>
+              <p>Look at the image, and <span class="info-sound-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9v6h4l5 5V4L8 9H4z"></path><g class="sound-icon-waves"><path d="M16.5 8.5a5 5 0 0 1 0 7" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"></path><path d="M19 6a9 9 0 0 1 0 12" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"></path></g></svg></span> <b>listen</b> to the <span id="infoNounListen">bird</span> <span id="infoSoundWord">calls</span>, then guess the species!</p>
+              <p>You can use common names or scientific nomenclature. It's okay if you don't know — try to get as close as possible on the taxonomic tree. You can use the <span class="info-pick-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="5.5" height="5.5" rx="1"></rect><rect x="9.25" y="2" width="5.5" height="5.5" rx="1"></rect><rect x="16.5" y="2" width="5.5" height="5.5" rx="1"></rect><rect x="2" y="9.25" width="5.5" height="5.5" rx="1"></rect><rect x="9.25" y="9.25" width="5.5" height="5.5" rx="1"></rect><rect x="16.5" y="9.25" width="5.5" height="5.5" rx="1"></rect><rect x="2" y="16.5" width="5.5" height="5.5" rx="1"></rect><rect x="9.25" y="16.5" width="5.5" height="5.5" rx="1"></rect><rect x="16.5" y="16.5" width="5.5" height="5.5" rx="1"></rect></svg></span> <b>pick me</b> button to pick the right <span id="infoNounPick">bird</span> by matching it to a picture.</p>
+              <p>You can practice in your own backyard by narrowing the <b>region</b>, or focus on a specific branch of the tree by selecting the <b>mode</b>.</p>
+              <p>Increasing the <b>rarity</b> will increase your chances of encountering rare <span id="infoPlural2">birds</span>.</p>
+      </div>
+    </div>
+  </div>
+
   <div class="settings-root" id="settingsRoot" aria-hidden="true">
     <div class="settings-scrim" id="settingsScrim"></div>
+    <div class="theme-preview" id="themePreview" aria-hidden="true"><div class="theme-preview-label"></div></div>
     <div class="settings-sheet" id="settingsSheet" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" tabindex="-1">
       <div class="settings-head">
         <h2 id="settingsTitle">Settings</h2>
@@ -2786,29 +3427,53 @@
         <div class="theme-row">
           <span class="theme-label">Theme</span>
           <div class="theme-menu" id="themeMenu" role="group" aria-label="Color theme">
-            <button type="button" class="theme-swatch" data-theme-value="" title="Vireo (default)" aria-label="Vireo theme">
-              <span class="swatch-half swatch-a" style="background:#f8f8f8"></span><span class="swatch-half swatch-b" style="background:#8cb930"></span>
+            <button type="button" class="theme-swatch" data-theme-value="cardinal" data-bird="Northern Cardinal" data-sci="Cardinalis cardinalis" title="Cardinal — Northern Cardinal" aria-label="Cardinal theme" style="--l-bg:#f9f6f6;--l-ac:#c12532;--d-bg:#181011;--d-ac:#f4717c">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
             </button>
-            <button type="button" class="theme-swatch" data-theme-value="bluebird" title="Bluebird" aria-label="Bluebird theme">
-              <span class="swatch-half swatch-a" style="background:#ffffff"></span><span class="swatch-half swatch-b" style="background:#3454d1"></span>
+            <button type="button" class="theme-swatch" data-theme-value="thrasher" data-bird="Brown Thrasher" data-sci="Toxostoma rufum" title="Thrasher — Brown Thrasher" aria-label="Thrasher theme" style="--l-bg:#f7f5f1;--l-ac:#a5541f;--d-bg:#17120f;--d-ac:#d79468">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
             </button>
-            <button type="button" class="theme-swatch" data-theme-value="thrasher" title="Thrasher" aria-label="Thrasher theme">
-              <span class="swatch-half swatch-a" style="background:#f7f5f1"></span><span class="swatch-half swatch-b" style="background:#a5541f"></span>
+            <button type="button" class="theme-swatch" data-theme-value="oriole" data-bird="Baltimore Oriole" data-sci="Icterus galbula" title="Oriole — Baltimore Oriole" aria-label="Oriole theme" style="--l-bg:#f9f7f6;--l-ac:#ce670d;--d-bg:#181410;--d-ac:#f59847">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
             </button>
-            <button type="button" class="theme-swatch" data-theme-value="kingfisher" title="Kingfisher" aria-label="Kingfisher theme">
-              <span class="swatch-half swatch-a" style="background:#f5f8f9"></span><span class="swatch-half swatch-b" style="background:#0f8fa8"></span>
+            <button type="button" class="theme-swatch" data-theme-value="kestrel" data-bird="Nankeen Kestrel" data-sci="Falco cenchroides" title="Kestrel — Nankeen Kestrel" aria-label="Kestrel theme" style="--l-bg:#f6f6f0;--l-ac:#a67c1f;--d-bg:#17130f;--d-ac:#cf9d3e">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
             </button>
-            <button type="button" class="theme-swatch" data-theme-value="galah" title="Galah" aria-label="Galah theme">
-              <span class="swatch-half swatch-a" style="background:#f8f6f7"></span><span class="swatch-half swatch-b" style="background:#d94f7f"></span>
+            <button type="button" class="theme-swatch" data-theme-value="goldfinch" data-bird="American Goldfinch" data-sci="Spinus tristis" title="Goldfinch — American Goldfinch" aria-label="Goldfinch theme" style="--l-bg:#f9f8f6;--l-ac:#ae9204;--d-bg:#181710;--d-ac:#f5d63d">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
             </button>
-            <button type="button" class="theme-swatch" data-theme-value="kestrel" title="Kestrel" aria-label="Kestrel theme">
-              <span class="swatch-half swatch-a" style="background:#f6f6f0"></span><span class="swatch-half swatch-b" style="background:#a67c1f"></span>
+            <button type="button" class="theme-swatch" data-theme-value="" data-bird="Red-eyed Vireo" data-sci="Vireo olivaceus" title="Vireo (default) — Red-eyed Vireo" aria-label="Vireo theme" style="--l-bg:#f8f8f8;--l-ac:#74ac00;--d-bg:#15170f;--d-ac:#bfd88b">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
             </button>
-            <button type="button" class="theme-swatch" data-theme-value="grackle" title="Grackle" aria-label="Grackle theme">
-              <span class="swatch-half swatch-a" style="background:#f8f7fb"></span><span class="swatch-half swatch-b" style="background:#4d1de8"></span>
+            <button type="button" class="theme-swatch" data-theme-value="quetzal" data-bird="Resplendent Quetzal" data-sci="Pharomachrus mocinno" title="Quetzal — Resplendent Quetzal" aria-label="Quetzal theme" style="--l-bg:#f6f9f7;--l-ac:#1a7045;--d-bg:#101814;--d-ac:#6ecf9e">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
             </button>
-            <button type="button" class="theme-swatch" data-theme-value="heron" title="Heron" aria-label="Heron theme">
-              <span class="swatch-half swatch-a" style="background:#f5f6f7"></span><span class="swatch-half swatch-b" style="background:#4c6a75"></span>
+            <button type="button" class="theme-swatch" data-theme-value="mallard" data-bird="Mallard" data-sci="Anas platyrhynchos" title="Mallard — Mallard" aria-label="Mallard theme" style="--l-bg:#f6f9f8;--l-ac:#0e816d;--d-bg:#101817;--d-ac:#54d4bf">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
+            </button>
+            <button type="button" class="theme-swatch" data-theme-value="kingfisher" data-bird="Common Kingfisher" data-sci="Alcedo atthis" title="Kingfisher — Common Kingfisher" aria-label="Kingfisher theme" style="--l-bg:#f5f8f9;--l-ac:#0f8fa8;--d-bg:#0f1617;--d-ac:#50cae1">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
+            </button>
+            <button type="button" class="theme-swatch" data-theme-value="heron" data-bird="White-faced Heron" data-sci="Egretta novaehollandiae" title="Heron — White-faced Heron" aria-label="Heron theme" style="--l-bg:#f5f6f7;--l-ac:#4c6a75;--d-bg:#101314;--d-ac:#8fb0bb">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
+            </button>
+            <button type="button" class="theme-swatch" data-theme-value="fairywren" data-bird="Superb Fairywren" data-sci="Malurus cyaneus" title="Fairywren — Superb Fairywren" aria-label="Fairywren theme" style="--l-bg:#f6f8f9;--l-ac:#0c78bb;--d-bg:#101518;--d-ac:#55b5f1">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
+            </button>
+            <button type="button" class="theme-swatch" data-theme-value="bluebird" data-bird="Eastern Bluebird" data-sci="Sialia sialis" title="Bluebird — Eastern Bluebird" aria-label="Bluebird theme" style="--l-bg:#ffffff;--l-ac:#3454d1;--d-bg:#14151d;--d-ac:#5c7cfa">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
+            </button>
+            <button type="button" class="theme-swatch" data-theme-value="grackle" data-bird="Common Grackle" data-sci="Quiscalus quiscula" title="Grackle — Common Grackle" aria-label="Grackle theme" style="--l-bg:#f8f7fb;--l-ac:#4d1de8;--d-bg:#0b0b0d;--d-ac:#8b6cf0">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
+            </button>
+            <button type="button" class="theme-swatch" data-theme-value="roller" data-bird="Lilac-breasted Roller" data-sci="Coracias caudatus" title="Roller — Lilac-breasted Roller" aria-label="Roller theme" style="--l-bg:#f8f6f9;--l-ac:#9342ae;--d-bg:#161018;--d-ac:#c985e0">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
+            </button>
+            <button type="button" class="theme-swatch" data-theme-value="hummingbird" data-bird="Anna’s Hummingbird" data-sci="Calypte anna" title="Hummingbird — Anna’s Hummingbird" aria-label="Hummingbird theme" style="--l-bg:#f9f6f8;--l-ac:#b0218c;--d-bg:#181016;--d-ac:#e774ca">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
+            </button>
+            <button type="button" class="theme-swatch" data-theme-value="galah" data-bird="Galah" data-sci="Eolophus roseicapilla" title="Galah — Galah" aria-label="Galah theme" style="--l-bg:#f8f6f7;--l-ac:#d94f7f;--d-bg:#170f12;--d-ac:#e198b2">
+              <span class="swatch-half swatch-a"></span><span class="swatch-half swatch-b"></span>
             </button>
           </div>
         </div>
@@ -3029,7 +3694,59 @@
     CZ: ["czechia", "czech republic"],
     TR: ["turkey", "turkiye"]
   };
-  const GAZ_KIND_LABEL = { country: "Country", division: "State / province", metro: "City area" };
+  const GAZ_KIND_LABEL = { group: "Region", country: "Country", division: "State / province", metro: "City area" };
+
+  // Broad multi-country regions. Picking one resolves each member country to
+  // its iNaturalist place and queries them together (iNaturalist accepts a
+  // comma-separated place_id list). Membership is by ISO country code.
+  const GAZ_GROUPS = [
+    { key: "europe", name: "Europe", aliases: ["european union", "eu"],
+      codes: "AL AD AT BY BE BA BG HR CY CZ DK EE FO FI FR DE GI GR GG HU IS IE IM IT JE XK LV LI LT LU MT MD MC ME NL MK NO PL PT RO RU SM RS SK SI ES SJ SE CH UA GB VA AX" },
+    { key: "western-europe", name: "Western Europe", aliases: [],
+      codes: "AT BE FR DE IE LI LU MC NL CH GB" },
+    { key: "northern-europe", name: "Northern Europe", aliases: ["scandinavia", "nordic", "nordics", "baltic"],
+      codes: "DK EE FO FI IS LV LT NO SJ SE AX" },
+    { key: "southern-europe", name: "Southern Europe", aliases: ["mediterranean europe", "balkans"],
+      codes: "AL AD BA HR CY GR IT XK MT ME MK PT SM RS SI ES VA" },
+    { key: "eastern-europe", name: "Eastern Europe", aliases: [],
+      codes: "BY BG CZ HU MD PL RO RU SK UA" },
+    { key: "british-isles", name: "British Isles", aliases: ["britain and ireland", "uk and ireland"],
+      codes: "GB IE IM JE GG" },
+    { key: "north-america", name: "North America", aliases: [],
+      codes: "CA US MX GL BM PM" },
+    { key: "central-america", name: "Central America", aliases: [],
+      codes: "BZ CR SV GT HN NI PA" },
+    { key: "caribbean", name: "Caribbean", aliases: ["west indies"],
+      codes: "AI AG AW BS BB BQ VG KY CU CW DM DO GD GP HT JM MQ MS PR BL KN LC MF VC SX TT TC VI" },
+    { key: "latin-america", name: "Latin America", aliases: ["south and central america", "central and south america"],
+      codes: "MX BZ CR SV GT HN NI PA CU DO HT PR AR BO BR CL CO EC FK GF GY PY PE SR UY VE" },
+    { key: "south-america", name: "South America", aliases: [],
+      codes: "AR BO BR CL CO EC FK GF GY PY PE SR UY VE" },
+    { key: "africa", name: "Africa", aliases: [],
+      codes: "DZ AO BJ BW BF BI CM CV CF TD KM CG CD CI DJ EG GQ ER SZ ET GA GM GH GN GW KE LS LR LY MG MW ML MR MU YT MA MZ NA NE NG RE RW SH ST SN SC SL SO ZA SS SD TZ TG TN UG EH ZM ZW" },
+    { key: "north-africa", name: "North Africa", aliases: [],
+      codes: "DZ EG LY MA SD TN EH" },
+    { key: "sub-saharan-africa", name: "Sub-Saharan Africa", aliases: [],
+      codes: "AO BJ BW BF BI CM CV CF TD KM CG CD CI DJ GQ ER SZ ET GA GM GH GN GW KE LS LR MG MW ML MR MU YT MZ NA NE NG RE RW SH ST SN SC SL SO ZA SS TZ TG UG ZM ZW" },
+    { key: "middle-east", name: "Middle East", aliases: ["west asia", "western asia"],
+      codes: "BH CY EG IR IQ IL JO KW LB OM PS QA SA SY TR AE YE" },
+    { key: "asia", name: "Asia", aliases: [],
+      codes: "AF AM AZ BH BD BT BN KH CN GE HK IN ID IR IQ IL JP JO KZ KW KG LA LB MO MY MV MN MM NP KP OM PK PS PH QA SA SG KR LK SY TW TJ TH TL TR TM AE UZ VN YE" },
+    { key: "east-asia", name: "East Asia", aliases: [],
+      codes: "CN HK JP KP KR MO MN TW" },
+    { key: "southeast-asia", name: "Southeast Asia", aliases: ["asean"],
+      codes: "BN KH ID LA MY MM PH SG TH TL VN" },
+    { key: "south-asia", name: "South Asia", aliases: ["indian subcontinent"],
+      codes: "AF BD BT IN MV NP PK LK" },
+    { key: "central-asia", name: "Central Asia", aliases: [],
+      codes: "KZ KG TJ TM UZ" },
+    { key: "oceania", name: "Oceania", aliases: ["australasia"],
+      codes: "AU NZ FJ PG SB VU NC PF WS TO KI FM MH PW NR TV CK NU TK WF AS GU MP PN NF" },
+    { key: "pacific-islands", name: "Pacific Islands", aliases: ["pacific", "south pacific", "polynesia", "micronesia", "melanesia"],
+      codes: "FJ PG SB VU NC PF WS TO KI FM MH PW NR TV CK NU TK WF AS GU MP PN" },
+    { key: "indian-ocean-islands", name: "Indian Ocean Islands", aliases: [],
+      codes: "MG MU SC KM RE YT MV" }
+  ].map(g => Object.assign(g, { codes: g.codes.split(" ") }));
 
   function gazNorm(s){
     return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
@@ -3051,6 +3768,10 @@
   function gazEntries(){
     if(gazEntriesCache) return gazEntriesCache;
     const out = [];
+    GAZ_GROUPS.forEach(g => {
+      out.push({ kind: "group", prio: -1, cc: "", name: g.name, label: g.name, codes_: g.codes,
+        norms: [gazNorm(g.name)].concat(g.aliases.map(gazNorm)), key: g.key });
+    });
     GAZ.c.forEach(([cc, name]) => {
       out.push({ kind: "country", prio: 0, cc, name, label: name,
         norms: [gazNorm(name)].concat((GAZ_ALIASES[cc] || []).map(gazNorm)), key: "country-" + cc });
@@ -3086,6 +3807,7 @@
     const scored = [];
     for(const e of gazEntries()){
       if(ctx){
+        if(e.kind === "group") continue;
         const cn = gazNorm(GAZ_COUNTRY_NAME[e.cc] || "");
         if(!(cn.startsWith(ctx) || gazNorm(e.cc) === ctx)) continue;
       }
@@ -3116,6 +3838,10 @@
     ? gazEntries().find(e => e.kind === "metro" && e.key === params.get("metro")) : null;
   if(initialMetroEntry){ regionBBox = initialMetroEntry.bbox; metroKey = initialMetroEntry.key; }
 
+  // A region group (e.g. Europe) is stored as placeId = "id1,id2,..." plus groupKey.
+  let groupKey = null;
+  const initialGroupEntry = (!params.get("place_id") && !params.get("metro") && params.get("region"))
+    ? gazEntries().find(e => e.kind === "group" && e.key === params.get("region")) : null;
   function hasRegion(){ return !!(placeId || regionBBox); }
   function regionKey(){ return placeId ? "p" + placeId : (regionBBox ? "b" + regionBBox.join(",") : ""); }
   function applyRegionParams(qs){
@@ -4064,6 +4790,7 @@
           const regionLabel = el.regionInput.value.trim() || "that region";
           showError(`No observations found for "${modeLabel}" in ${regionLabel} — switching region to Everywhere.`);
           placeId = null;
+          groupKey = null;
           regionBBox = null;
           metroKey = null;
           el.regionInput.value = "";
@@ -4074,6 +4801,7 @@
           const url = new URL(location.href);
           url.searchParams.delete("place_id");
           url.searchParams.delete("metro");
+          url.searchParams.delete("region");
           history.replaceState(null, "", url);
           setTimeout(() => { if(myToken === roundToken) loadNewRound(); }, 900);
         }else{
@@ -4379,6 +5107,8 @@
 
   function renderLadder(){
     el.ladder.innerHTML = "";
+    const infoTip = document.getElementById("ladderInfoTip");
+    if(infoTip) infoTip.hidden = true;
     const oldCrumb = document.getElementById("ladderCrumb");
     if(oldCrumb) oldCrumb.remove();
     state.chain.forEach((node, i) => {
@@ -4425,6 +5155,8 @@
         if(node.id) fetchTaxonPhotoGrid(node.id);
       }
     });
+    const infoTip = document.getElementById("ladderInfoTip");
+    if(infoTip) infoTip.hidden = !el.ladder.querySelector(".rung.revealed");
     if(state.bestIdx >= 0 && state.chain[state.bestIdx] && !LADDER_HIDDEN_RANKS.has(state.chain[state.bestIdx].rank)){
       const node = state.chain[state.bestIdx];
       el.bestLine.textContent = "";
@@ -4469,13 +5201,13 @@
       const nm = document.createElement("span");
       nm.className = "crumb-name";
       nm.textContent = node.name;
-      chip.appendChild(nm);
       if(node.common){
         const cm = document.createElement("span");
         cm.className = "crumb-cname";
         cm.textContent = node.common;
         chip.appendChild(cm);
       }
+      chip.appendChild(nm);
       chip.style.setProperty("--d", (i * FOLD_STAGGER) + "ms");
       // Same photo-grid preview as hovering an expanded rung.
       chip.addEventListener("mouseenter", () => scheduleTierGrid(node));
@@ -4960,6 +5692,44 @@
     return [...candidates];
   }
 
+  // AviList has no English names at order level, so the orders' common names
+  // come from the same place the taxonomic ladder gets them: iNaturalist's
+  // preferred_common_name. They're loaded once (a single request listing all
+  // bird orders) and also seeded from any ladder already on screen, so a
+  // guess like "parrot" can award Psittaciformes (Parrots).
+  let aviOrderNameMap = null;       // normalized English name -> AviList order row
+  let aviOrderNamePromise = null;
+  function aviOrderNameKey(n){ return tokenize(n).map(normalizeToken).filter(Boolean).join(" "); }
+  function addAviOrderName(sci, common){
+    if(!sci || !common) return;
+    const row = AVI_LIST.find(t => t.rank === "order" && t.scientific.toLowerCase() === String(sci).toLowerCase());
+    if(!row) return;
+    if(!aviOrderNameMap) aviOrderNameMap = new Map();
+    const withName = Object.assign({}, row, { common });
+    const key = aviOrderNameKey(common);
+    if(key) aviOrderNameMap.set(key, withName);
+  }
+  function seedAviOrderNamesFromChain(){
+    try{
+      ((state && state.chain) || []).forEach(n => { if(n.rank === "order") addAviOrderName(n.name, n.common); });
+    }catch(e){}
+  }
+  function loadAviOrderNames(){
+    if(!aviOrderNamePromise){
+      aviOrderNamePromise = fetchJSON(`${API}/taxa?taxon_id=3&rank=order&is_active=true&per_page=100&locale=en`)
+        .then(data => { (data.results || []).forEach(t => addAviOrderName(t.name, t.preferred_common_name)); })
+        .catch(() => { aviOrderNamePromise = null; }); // retry on a later guess
+    }
+    return aviOrderNamePromise;
+  }
+  async function aviListOrderByEnglishName(query){
+    seedAviOrderNamesFromChain();
+    const key = aviOrderNameKey(query);
+    if(!key) return null;
+    if(!(aviOrderNameMap && aviOrderNameMap.has(key))) await loadAviOrderNames();
+    return (aviOrderNameMap && aviOrderNameMap.get(key)) || null;
+  }
+
   function aviListPseudoTaxon(t){
     if(!t) return null;
     return {
@@ -5019,16 +5789,28 @@
     let results = [];
     try{ results = await searchTaxa(query, null, 1); }catch(e){ results = []; }
 
-    const candidates = [];
-    const seen = new Set();
-    for(const t of results){
-      const scientific = t && t.name;
-      const avi = scientific && AVI_BY_SCIENTIFIC.get(aviScientificKey(scientific));
-      if(avi && !seen.has(avi.scientific)){
-        seen.add(avi.scientific);
-        candidates.push(avi);
+    const toCandidates = list => {
+      const out = [];
+      const seen = new Set();
+      for(const t of list){
+        const scientific = t && t.name;
+        const avi = scientific && AVI_BY_SCIENTIFIC.get(aviScientificKey(scientific));
+        if(avi && !seen.has(avi.scientific)){
+          seen.add(avi.scientific);
+          out.push(avi);
+        }
       }
-    }
+      return out;
+    };
+
+    // If iNaturalist lists the query as an exact common name of some taxa
+    // (e.g. "Pied Cormorant" = Phalacrocorax varius, which AviList calls
+    // "Australian Pied Cormorant"), only those taxa are candidates; the
+    // looser autocomplete neighbours are dropped. `.exact` flags this.
+    let candidates = toCandidates(results.filter(t =>
+      t && sameCanonicalName(query, t.preferred_common_name || "", "common")));
+    if(candidates.length) candidates.exact = true;
+    else candidates = toCandidates(results);
 
     NAME_LOOKUP_CACHE.set(cacheKey, candidates);
     return candidates;
@@ -5111,6 +5893,11 @@
     let taxonomicAward = null;
     if(familyGroups.length === 1){
       taxonomicAward = aviListPseudoTaxon(familyGroups[0]);
+    }else{
+      // Ambiguous across families (e.g. "parrot") or none: a whole-name match
+      // to an order's English name awards that order.
+      const orderHit = await aviListOrderByEnglishName(cleaned);
+      if(orderHit) taxonomicAward = aviListPseudoTaxon(orderHit);
     }
 
     // Typo tolerance: a single unambiguous near-miss of an AviList name
@@ -5119,8 +5906,13 @@
     if(!taxonomicAward){
       const near = aviListLooseNear(cleaned);
       if(near.length){
-        const chosen = lowestCommonAviListTaxon(near) || near[0];
-        return aviListPseudoTaxon(chosen);
+        // An exact alias on iNaturalist outranks a typo guess: "Pied
+        // Cormorant" is 2 edits from "Reed Cormorant" but is a real name.
+        const alias = await fetchAliasCandidates(cleaned);
+        if(!alias.exact){
+          const chosen = lowestCommonAviListTaxon(near) || near[0];
+          return aviListPseudoTaxon(chosen);
+        }
       }
     }
 
@@ -6264,8 +7056,7 @@
 
     const infoBtnEl = document.getElementById("infoBtn");
     if(infoBtnEl){
-      infoBtnEl.setAttribute("aria-label", `About ${cls.appPrefix}ID`);
-      infoBtnEl.setAttribute("title", `About ${cls.appPrefix}ID`);
+      infoBtnEl.setAttribute("aria-label", `How to play ${cls.appPrefix}ID`);
     }
 
     const setText = (id, text) => {
@@ -6443,7 +7234,7 @@
 
   function setRegionFlag(place){
     const code = place ? countryCodeFromPlace(place) : "";
-    const flag = flagEmojiFromCountryCode(code);
+    const flag = (place && place.isGroup) ? "\u{1F30D}" : flagEmojiFromCountryCode(code);
     el.regionFlag.textContent = flag;
     el.regionInput.classList.toggle("has-flag", !!flag);
     sizeRegionInput();
@@ -6505,6 +7296,14 @@
   }
 
   function initializeRegionInput(){
+    if(initialGroupEntry){
+      el.regionInput.value = initialGroupEntry.label;
+      committedRegionValue = initialGroupEntry.label;
+      committedRegionPlace = { name: initialGroupEntry.label, isGroup: true };
+      setRegionFlag(committedRegionPlace);
+      updateRegionChip();
+      return;
+    }
     if(!placeId && initialMetroEntry){
       el.regionInput.value = initialMetroEntry.label;
       committedRegionValue = initialMetroEntry.label;
@@ -6572,26 +7371,92 @@
     return segs[segs.length - 1].trim().toUpperCase();
   }
 
+  // iNaturalist often drops the admin-type word the gazetteer keeps
+  // ("Tasman District" -> "Tasman", "Gauteng Province" -> "Gauteng",
+  // "Canton of Solothurn" -> "Solothurn") and may add parentheticals
+  // ("Falkland Islands (Islas Malvinas)").
+  function placeNameVariants(name){
+    const out = [];
+    const add = v => { v = String(v || "").trim(); if(v && !out.some(o => gazNorm(o) === gazNorm(v))) out.push(v); };
+    const base = String(name || "").replace(/\s*\(.*?\)\s*/g, " ").trim();
+    add(name);
+    add(base);
+    const noPrefix = base.replace(/^(canton|province|state|region|district|county|department|prefecture|governorate|municipality|republic|kingdom|territory)\s+(of|de|du|des)\s+(the\s+)?/i, "").trim();
+    add(noPrefix);
+    for(const v of [base, noPrefix]){
+      add(v.replace(/\s+(district|region|province|county|state|governorate|prefecture|department|division|municipality|parish|territory|canton)$/i, ""));
+    }
+    return out;
+  }
+
   async function resolveEntryToPlace(entry){
     const cacheKey = "gaz:" + entry.key;
     if(placeIdCache[cacheKey]) return placeIdCache[cacheKey];
-    const qs = new URLSearchParams({ q: entry.name, per_page: "30" });
-    const data = await fetchJSON(`${API}/places/autocomplete?${qs.toString()}`);
-    const want = gazNorm(entry.name);
-    const wantLevel = entry.kind === "country" ? 0 : 10;
+    const isCountry = entry.kind === "country";
+    const names = placeNameVariants(entry.name);
+    const wants = new Set(names.map(gazNorm));
     const inCountry = p => countryCodeFromPlace(p) === entry.cc || placeLastSegment(p) === entry.cc;
-    const candidates = (data.results || []).filter(p => Number(p.admin_level) === wantLevel && inCountry(p));
-    let place = candidates.find(p => gazNorm(p.name) === want || placeFirstSegment(p) === want);
-    if(!place && entry.kind === "country"){
-      place = candidates.find(p => countryCodeFromPlace(p) === entry.cc); // iNat may spell the country differently
+    const nameOf = p => gazNorm(String(p.name || "").replace(/\s*\(.*?\)\s*/g, " "));
+    const nameHit = p => wants.has(nameOf(p)) || wants.has(placeFirstSegment(p));
+    const bySize = (x, y) => (Number(y.bbox_area) || 0) - (Number(x.bbox_area) || 0);
+
+    const seenAll = [];
+    let place = null;
+    for(const queryName of names){
+      const qs = new URLSearchParams({ q: queryName, per_page: "30" });
+      const data = await fetchJSON(`${API}/places/autocomplete?${qs.toString()}`);
+      const results = data.results || [];
+      seenAll.push(...results);
+
+      if(isCountry){
+        const lvl0 = results.filter(p => Number(p.admin_level) === 0);
+        // Country code is not always derivable from the place (e.g. the
+        // Falkland Islands), so a name match at country level is enough.
+        place = lvl0.find(p => nameHit(p) && inCountry(p)) || lvl0.find(nameHit)
+          || lvl0.find(p => countryCodeFromPlace(p) === entry.cc)
+          || lvl0.filter(p => [...wants].some(w => nameOf(p).startsWith(w) || w.startsWith(nameOf(p)))).sort(bySize)[0];
+      }else{
+        const inC = results.filter(inCountry);
+        place = inC.find(p => Number(p.admin_level) === 10 && nameHit(p))
+          // other standard admin levels, still same country + same name
+          || inC.find(p => p.admin_level != null && Number(p.admin_level) > 0 && nameHit(p))
+          || inC.filter(p => Number(p.admin_level) === 10 && names.some(n => placeMatchScore(n, p) <= 1)).sort(bySize)[0];
+      }
+      if(place) break;
     }
     if(!place){
-      place = candidates
-        .filter(p => placeMatchScore(entry.name, p) <= 1)
-        .sort((x, y) => (Number(y.bbox_area) || 0) - (Number(x.bbox_area) || 0))[0];
+      console.warn("Region match failed for", entry, "tried", names,
+        "iNat returned", seenAll.map(p => ({ id: p.id, name: p.name, display: p.display_name, level: p.admin_level })));
     }
     if(place) placeIdCache[cacheKey] = place;
     return place || null;
+  }
+
+  // Resolve every member country of a group to an iNaturalist place id.
+  // Returns the comma-joined id list ("" if nothing resolved).
+  async function resolveGroupToPlaceIds(entry, onProgress){
+    const cacheKey = "group:" + entry.key;
+    if(placeIdCache[cacheKey]) return placeIdCache[cacheKey];
+    const byCode = {};
+    gazEntries().forEach(e => { if(e.kind === "country") byCode[e.cc] = e; });
+    const targets = (entry.codes_ || []).map(c => byCode[c]).filter(Boolean);
+    const ids = new Array(targets.length).fill(null);
+    let next = 0, done = 0;
+    async function worker(){
+      while(next < targets.length){
+        const i = next++;
+        try{
+          const p = await resolveEntryToPlace(targets[i]);
+          if(p) ids[i] = p.id;
+        }catch(e){ console.warn("Group member failed", targets[i].name, e); }
+        done++;
+        if(onProgress) onProgress(done, targets.length);
+      }
+    }
+    await Promise.all([worker(), worker(), worker(), worker()]);
+    const out = Array.from(new Set(ids.filter(Boolean))).join(",");
+    if(out) placeIdCache[cacheKey] = out;
+    return out;
   }
 
   // ---------- region suggestion dropdown ----------
@@ -6622,8 +7487,9 @@
       return;
     }
     el.regionSuggest.innerHTML = results.map((e, i) => {
-      const flag = flagEmojiFromCountryCode(e.cc);
-      const meta = GAZ_KIND_LABEL[e.kind] + (e.kind === "country" ? "" : " · " + (GAZ_COUNTRY_NAME[e.cc] || e.cc));
+      const flag = e.kind === "group" ? "\u{1F30D}" : flagEmojiFromCountryCode(e.cc);
+      const meta = e.kind === "group" ? `Region · ${e.codes_.length} countries & territories`
+        : GAZ_KIND_LABEL[e.kind] + (e.kind === "country" ? "" : " · " + (GAZ_COUNTRY_NAME[e.cc] || e.cc));
       return `<li class="region-suggest-item" data-idx="${i}" role="option">${flag ? `<span class="rs-flag">${flag}</span>` : ""}<span class="rs-label">${escapeHtml(e.name)}</span><span class="rs-meta">${escapeHtml(meta)}</span></li>`;
     }).join("");
     el.regionSuggest.classList.add("show");
@@ -6638,7 +7504,9 @@
     const url = new URL(location.href);
     url.searchParams.delete("place_id");
     url.searchParams.delete("metro");
-    if(placeId) url.searchParams.set("place_id", placeId);
+    url.searchParams.delete("region");
+    if(groupKey) url.searchParams.set("region", groupKey);
+    else if(placeId) url.searchParams.set("place_id", placeId);
     else if(metroKey) url.searchParams.set("metro", metroKey);
     history.replaceState(null, "", url);
   }
@@ -6649,7 +7517,17 @@
     setRegionError("");
     try{
       let newPlaceId = null;
-      if(entry.kind !== "metro"){
+      if(entry.kind === "group"){
+        el.regionStatus.textContent = "finding region…";
+        newPlaceId = await resolveGroupToPlaceIds(entry, (d, n) => { el.regionStatus.textContent = `finding countries… ${d}/${n}`; });
+        if(!newPlaceId){
+          el.regionStatus.textContent = "";
+          setRegionError(`Couldn't match ${entry.name} to iNaturalist places.`);
+          el.regionInput.disabled = false;
+          el.regionInput.focus();
+          return;
+        }
+      }else if(entry.kind !== "metro"){
         el.regionStatus.textContent = "finding region…";
         const place = await resolveEntryToPlace(entry);
         if(!place){
@@ -6662,11 +7540,12 @@
         newPlaceId = place.id;
       }
       placeId = newPlaceId;
+      groupKey = entry.kind === "group" ? entry.key : null;
       regionBBox = entry.kind === "metro" ? entry.bbox : null;
       metroKey = entry.kind === "metro" ? entry.key : null;
       el.regionInput.value = entry.label;
       committedRegionValue = entry.label;
-      committedRegionPlace = { country_code: entry.cc, name: entry.label };
+      committedRegionPlace = { country_code: entry.cc, name: entry.label, isGroup: entry.kind === "group" };
       setRegionFlag(committedRegionPlace); // also resizes
       el.regionStatus.textContent = "";
     }catch(e){
@@ -6692,6 +7571,7 @@
     if(val === committedRegionValue) return; // already applied (e.g. via a dropdown pick) or unchanged
     if(!val){
       placeId = null;
+      groupKey = null;
       regionBBox = null;
       metroKey = null;
       setRegionError("");
@@ -6744,6 +7624,15 @@
     if(state.finished){ loadNewRound(); }
     else{ finishRound(false); }
   });
+  // Tab always triggers the main action button (Reveal species / Next).
+  // Left alone while the Settings sheet is open so its controls stay reachable.
+  document.addEventListener("keydown", e => {
+    if(e.key !== "Tab" || e.ctrlKey || e.altKey || e.metaKey) return;
+    if(document.documentElement.classList.contains("settings-open")) return;
+    e.preventDefault();
+    if(e.repeat) return;
+    el.advanceBtn.click(); // no-op while the button is disabled (loading)
+  });
   el.backBtn.addEventListener("click", restorePreviousRound);
   el.pickBtn.addEventListener("click", startPickMe);
   el.soundBtn.addEventListener("click", toggleBirdSound);
@@ -6753,6 +7642,7 @@
   el.classSelect.addEventListener("change", onClassChange);
   el.regionInput.addEventListener("change", onRegionChange);
   el.regionInput.addEventListener("input", () => {
+    if(el.regionInput.classList.contains("is-error")) setRegionError("");
     sizeRegionInput();
     const val = el.regionInput.value.trim();
     if(regionSuggestDebounceId) clearTimeout(regionSuggestDebounceId);
@@ -6883,37 +7773,46 @@
   el.rarityNumber.value = String(rarity);
   updateBackButton();
   updateRarityLabel();
-  loadNewRound();
+  if(initialGroupEntry){
+    // Shared link to a region group: resolve its countries first, then start.
+    setLoading(true);
+    resolveGroupToPlaceIds(initialGroupEntry).then(ids => {
+      if(ids){ placeId = ids; groupKey = initialGroupEntry.key; }
+      else{
+        el.regionInput.value = ""; committedRegionValue = ""; committedRegionPlace = null;
+        el.regionFlag.textContent = ""; el.regionInput.classList.remove("has-flag");
+        sizeRegionInput(); syncRegionUrl();
+      }
+      updateRegionChip();
+    }).catch(() => {}).then(() => loadNewRound());
+  }else{
+    loadNewRound();
+  }
 })();
 
-/* ---------- info popover ("?" beside "Guess that bird!") ---------- */
+/* ---------- "How to play" modal ---------- */
 (function(){
-  var wrap = document.getElementById('infoWrap');
+  var root = document.getElementById('howtoRoot');
   var btn = document.getElementById('infoBtn');
-  var popover = document.getElementById('infoPopover');
-  if(!wrap || !btn || !popover) return;
-
-  function closePopover(){
-    wrap.classList.remove('open');
-    btn.setAttribute('aria-expanded', 'false');
-    popover.setAttribute('aria-hidden', 'true');
+  var dialog = document.getElementById('howtoDialog');
+  var closeBtn = document.getElementById('howtoClose');
+  var scrim = document.getElementById('howtoScrim');
+  if(!root || !btn || !dialog) return;
+  function open(){
+    root.classList.add('open'); root.setAttribute('aria-hidden', 'false');
+    document.documentElement.classList.add('howto-open');
+    setTimeout(function(){ try{ dialog.focus({ preventScroll: true }); }catch(e){} }, 30);
   }
-  function openPopover(){
-    wrap.classList.add('open');
-    btn.setAttribute('aria-expanded', 'true');
-    popover.setAttribute('aria-hidden', 'false');
+  function close(){
+    if(!root.classList.contains('open')) return;
+    root.classList.remove('open'); root.setAttribute('aria-hidden', 'true');
+    document.documentElement.classList.remove('howto-open');
+    try{ btn.focus({ preventScroll: true }); }catch(e){}
   }
-
-  btn.addEventListener('click', function(e){
-    e.stopPropagation();
-    if(wrap.classList.contains('open')) closePopover(); else openPopover();
-  });
-  document.addEventListener('click', function(e){
-    if(!wrap.contains(e.target)) closePopover();
-  });
-  document.addEventListener('keydown', function(e){
-    if(e.key === 'Escape') closePopover();
-  });
+  btn.addEventListener('click', open);
+  closeBtn.addEventListener('click', close);
+  scrim.addEventListener('click', close);
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') close(); });
 })();
 
 /* ---------- theme settings (lives in the Settings panel) ---------- */
@@ -6924,7 +7823,9 @@
   var appearanceBtn = document.getElementById('appearanceToggleBtn');
   var appearanceLabel = document.getElementById('appearanceLabel');
 
+  var selectedTheme = '';
   function applyTheme(value){
+    selectedTheme = value;
     if (value) root.setAttribute('data-theme', value);
     else root.removeAttribute('data-theme');
     swatches.forEach(function(btn){
@@ -6955,6 +7856,92 @@
   appearanceBtn.addEventListener('click', function(){
     applyAppearance(root.getAttribute('data-appearance') !== 'dark');
   });
+
+  // ---- live theme preview + bird photo card (hover / focus on a swatch) ----
+  var settingsRoot = document.getElementById('settingsRoot');
+  var sheetEl = document.getElementById('settingsSheet');
+  var preview = document.getElementById('themePreview');
+  var pvLabel = preview.querySelector('.theme-preview-label');
+  var birds = {};            // sci name -> <img> (fully decoded, lives in the preview card)
+  var endTimer = null, active = null;
+
+  // Load every bird once, ahead of time: fetch the iNaturalist photo, decode it
+  // off-screen, and park it as a hidden <img> so showing it later is instant
+  // (no network, no progressive/pixelated paint).
+  function loadBird(sci){
+    if (birds[sci]) return birds[sci].ready;
+    var img = document.createElement('img');
+    img.alt = ''; img.decoding = 'async';
+    var rec = birds[sci] = { img: img, ok: false };
+    rec.ready = fetch('https://api.inaturalist.org/v1/taxa?rank=species&per_page=5&q=' + encodeURIComponent(sci))
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var t = (d.results || []).filter(function(x){ return x.name === sci && x.default_photo; })[0];
+        if (!t) throw 0;
+        img.src = t.default_photo.large_url || t.default_photo.medium_url;
+        return img.decode();
+      })
+      .then(function(){ preview.insertBefore(img, pvLabel); rec.ok = true; })
+      .catch(function(){ delete birds[sci]; });
+    return rec.ready;
+  }
+  function warmAll(){ swatches.forEach(function(b){ var c = b.getAttribute('data-sci'); if (c) loadBird(c); }); }
+
+  function placePreview(){
+    var r = sheetEl.getBoundingClientRect(), gap = 10, want = Math.min(r.width * 0.62, 300);
+    var below = window.innerHeight - 8 - (r.bottom + gap);
+    var top, h;
+    if (below >= 140){ h = Math.round(Math.min(want, below)); top = r.bottom + gap; }   // just under the sheet
+    else { h = Math.round(Math.min(want, r.top - gap - 8)); top = r.top - gap - h; }    // phones: sheet fills the bottom, sit above it
+    preview.style.left = r.left + 'px'; preview.style.top = Math.max(8, top) + 'px';
+    preview.style.width = r.width + 'px'; preview.style.height = h + 'px';
+  }
+  function setThemeAttr(v){ if (v) root.setAttribute('data-theme', v); else root.removeAttribute('data-theme'); }
+
+  function showBird(btn){
+    var sci = btn.getAttribute('data-sci');
+    Object.keys(birds).forEach(function(k){ birds[k].img.classList.toggle('on', k === sci); });
+    pvLabel.innerHTML = '';
+    pvLabel.appendChild(document.createTextNode(btn.getAttribute('data-bird')));
+    var i = document.createElement('i'); i.textContent = sci; pvLabel.appendChild(i);
+    placePreview();
+    preview.classList.add('show');
+  }
+  function startPreview(btn){
+    clearTimeout(endTimer);
+    active = btn;
+    settingsRoot.classList.add('previewing');
+    setThemeAttr(btn.getAttribute('data-theme-value'));
+    var sci = btn.getAttribute('data-sci');
+    if (birds[sci] && birds[sci].ok) showBird(btn);
+    else loadBird(sci).then(function(){ if (active === btn && birds[sci] && birds[sci].ok) showBird(btn); });
+  }
+  function endPreview(){
+    clearTimeout(endTimer); active = null;
+    settingsRoot.classList.remove('previewing');
+    preview.classList.remove('show');
+    setThemeAttr(selectedTheme);
+  }
+  // short grace period so sweeping across the gap between swatches doesn't flicker
+  function scheduleEnd(delay){ clearTimeout(endTimer); endTimer = setTimeout(endPreview, delay); }
+
+  swatches.forEach(function(btn){
+    btn.addEventListener('pointerenter', function(e){ if (e.pointerType === 'mouse') startPreview(btn); });
+    btn.addEventListener('pointerleave', function(e){ if (e.pointerType === 'mouse') scheduleEnd(80); });
+    btn.addEventListener('focus', function(){ startPreview(btn); });
+    btn.addEventListener('blur', function(){ scheduleEnd(80); });
+    btn.addEventListener('click', function(e){
+      // touch has no hover: flash the preview on tap instead
+      if (e.pointerType && e.pointerType !== 'mouse'){ startPreview(btn); scheduleEnd(1800); }
+    });
+  });
+  ['settingsClose','settingsDone','settingsScrim'].forEach(function(id){
+    document.getElementById(id).addEventListener('click', endPreview);
+  });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') endPreview(); });
+  document.getElementById('settingsBtn').addEventListener('click', warmAll);
+  // also warm quietly once the game has loaded, so even the first hover is instant
+  (window.requestIdleCallback || function(f){ setTimeout(f, 2500); })(warmAll);
 
   applyTheme('');
   applyAppearance(false);
