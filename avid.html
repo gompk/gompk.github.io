@@ -72,6 +72,7 @@
     --color-tier-order-bg: rgba(160,111,214,0.20);
     --color-tier-family: #3454d1;          /* family-level match */
     --color-tier-family-dim: #1e2350;      /* text on family tint (theme-aware) */
+    --color-tier-family-text: #3454d1;     /* family-coloured feedback text on the page surface (light appearance) */
     --color-tier-family-bg: rgba(52,84,209,0.18);
     --color-tier-genus: #2f9e44;           /* genus-level match */
     --color-tier-genus-dim: #1a5c27;       /* text on genus tint (theme-aware) */
@@ -297,6 +298,7 @@
 
   /* ===== vireo (light) — this is also :root's default palette ===== */
   [data-appearance="dark"]{
+    --color-tier-family-text: #8da4f5;     /* family-coloured feedback text (dark appearance) */
     --color-content-bg: var(--color-bg-page);
     --color-input-bg: var(--color-bg-page-alt);
     --color-bg-page: #15170f;
@@ -1959,13 +1961,6 @@
     display: flex;
     flex-direction: column;}
 
-  .rung{
-    position: relative;
-    display: flex;
-    gap: 12px;
-    padding: 7px 4px 7px 0;
-    cursor: default;}
-  .rung.revealed{ cursor: pointer;}
 
   .tier-grid{
     position: absolute;
@@ -1992,148 +1987,50 @@
     pointer-events: none;}
   .tier-grid-label i{ opacity: 0.75; margin-left: 5px;}
 
-  .rung-marker{
-    flex: 0 0 16px;
-    width: 16px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;}
-  .rung-marker .dot{
-    flex: 0 0 auto;
-    width: 9px; height: 9px;
-    margin-top: 5px;
-    border-radius: 50%;
-    background: var(--color-bg-page);
-    border: 2px solid var(--color-text-muted);
-    transition: all 0.3s;}
-  .rung-marker .tick{
-    flex: 1 1 auto;
-    width: 1px;
-    min-height: 10px;
-    margin-top: 3px;
-    background: color-mix(in srgb, var(--color-border) var(--border-mix, 55%), var(--color-bg-page));
-    opacity: 0.55;}
-  .rung:last-child .rung-marker .tick{ display: none;}
 
-  .rung.revealed:not(.auto) .rung-marker .dot{
-    border-color: var(--color-accent);
-    background: var(--color-accent);}
-  .rung.revealed .rung-marker .tick{ background: var(--color-accent-soft); opacity: 0.85;}
 
-  .rung.revealed.auto .rung-marker .tick{ background: color-mix(in srgb, var(--color-border) var(--border-mix, 55%), var(--color-bg-page)); opacity: 0.55;}
-  .rung.revealed.auto .rk-name{ color: var(--color-text-faint);}
-  .rung.revealed.auto .rk-common{ color: var(--color-text-muted);}
 
-  .rung-body{
-    flex: 1 1 auto;
-    min-width: 0;
-    padding-bottom: 2px;}
-  .rung-top{
-    display: flex;
-    align-items: baseline;
-    gap: 7px;
-    flex-wrap: wrap;}
 
-  .rung .rk-flag{
-    display: none;
-    color: var(--color-text-muted);
-    border: 1px solid color-mix(in srgb, var(--color-border) var(--border-mix, 55%), var(--color-bg-page));
-    border-radius: 3px;
-    padding: 1px 5px;
-    vertical-align: middle;}
-  .rung.revealed.auto .rk-flag{ display: inline-block;}
 
-  .rung .rk-label{
-    color: var(--color-text-muted);
-    display:block;
-    margin-bottom: 2px;}
-  .rung .rk-name{
-    color: var(--color-text-secondary);
-    transition: color 0.2s;}
-  .rung .rk-common{
-    color: var(--color-text-muted);
-    display: block;
-    margin-top: 1px;
-    min-height: 14px;}
-  .rung.revealed .rk-name{ color: var(--color-text-primary);}
-  .rung.revealed .rk-common{ color: var(--color-accent);}
 
-  .rung.revealed.order-hit .rung-marker .dot{
-    border-color: var(--color-tier-order);
-    background: var(--color-tier-order);
-    box-shadow: 0 0 0 3px var(--color-tier-order-bg);}
-  .rung.order-hit .rung-marker .tick{ background: var(--color-tier-order); opacity: 0.85;}
-  .rung.order-hit .rung-body{
-    background: var(--color-tier-order-bg);
-    border-radius: var(--radius);
-    padding: 4px 8px;
-    margin: -4px -8px;}
-  .rung.order-hit .rk-name{ color: var(--color-tier-order-dim);}
-  .rung.order-hit .rk-common{ color: var(--color-tier-order-dim);}
 
-  .rung.revealed.family-hit .rung-marker .dot{
-    border-color: var(--color-tier-family);
-    background: var(--color-tier-family);
-    box-shadow: 0 0 0 3px var(--color-tier-family-bg);}
-  .rung.family-hit .rung-marker .tick{ background: var(--color-tier-family); opacity: 0.85;}
-  .rung.family-hit .rung-body{
-    background: var(--color-tier-family-bg);
-    border-radius: var(--radius);
-    padding: 4px 8px;
-    margin: -4px -8px;}
-  .rung.family-hit .rk-name{ color: var(--color-tier-family-dim);}
-  .rung.family-hit .rk-common{ color: var(--color-tier-family-dim);}
 
-  .rung.revealed.genus-hit .rung-marker .dot{
-    border-color: var(--color-tier-genus);
-    background: var(--color-tier-genus);
-    box-shadow: 0 0 0 3px var(--color-tier-genus-bg);}
-  .rung.genus-hit .rung-marker .tick{ background: var(--color-tier-genus); opacity: 0.85;}
-  .rung.genus-hit .rung-body{
-    background: var(--color-tier-genus-bg);
-    border-radius: var(--radius);
-    padding: 4px 8px;
-    margin: -4px -8px;}
-  .rung.genus-hit .rk-name{ color: var(--color-tier-genus-dim);}
-  .rung.genus-hit .rk-common{ color: var(--color-tier-genus-dim);}
 
-  .rung.revealed.species-hit .rung-marker .dot{
-    border-color: var(--color-tier-species);
-    background: var(--color-tier-species);
-    box-shadow: 0 0 0 3px var(--color-tier-species-bg);}
-  .rung.species-hit .rung-marker .tick{ background: var(--color-tier-species); opacity: 0.85;}
-  .rung.species-hit .rung-body{
-    background: var(--color-tier-species-bg);
-    border-radius: var(--radius);
-    padding: 4px 8px;
-    margin: -4px -8px;}
-  .rung.species-hit .rk-name{ color: var(--color-tier-species-dim);}
-  .rung.species-hit .rk-common{ color: var(--color-tier-species-dim);}
 
-  /* ---------- solved: ladder collapses into a coloured breadcrumb ---------- */
-  .ladder-crumb{
-    display: none;
-    width: 100%;
-    margin: 2px 0 6px;
-    padding: 6px 0;
-    background: none;
-    border: 0;
-    font: inherit;
-    text-align: left;
-    cursor: pointer;
-    color: inherit;}
-  .ladder-crumb.show{ display: block;}
-  .ladder-crumb:focus-visible{ outline: 2px solid var(--color-accent); outline-offset: 2px; border-radius: var(--radius);}
-  .crumb-path{
+  /* ---------- ladder: compact staircase of pills (live, filled as ranks are revealed) ---------- */
+  .ladder.crumb-path{
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 6px;}
-  .crumb-sep{ display: none;}
+    gap: 8px;
+    padding: 2px 0 6px;}
+  .crumb-row{
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 8px;
+    max-width: calc(100% - var(--depth, 0) * 20px);
+    margin-left: calc(var(--depth, 0) * 20px);}
+  .crumb-link{
+    position: absolute;
+    /* parent's dot centre sits 15px in from the parent's left edge = 5px left of this row's edge */
+    box-sizing: border-box;
+    left: -6px;
+    top: -8px;
+    width: 6px;
+    height: calc(50% + 8px);
+    border-left: 2px solid color-mix(in srgb, var(--color-border) 70%, var(--color-bg-page));
+    border-bottom: 2px solid color-mix(in srgb, var(--color-border) 70%, var(--color-bg-page));
+    border-bottom-left-radius: 4px;
+    pointer-events: none;}
   .crumb-chip{
     display: inline-flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 6px;
+    gap: 0 6px;
+    max-width: 100%;
+    box-sizing: border-box;
     padding: 4px 10px;
     border-radius: 999px;
     border: 1px solid var(--chip-c);
@@ -2144,51 +2041,123 @@
     line-height: 1.25;
     text-transform: none;
     letter-spacing: normal;
-    opacity: 0;
-    transform: translateY(8px) scale(0.85);
-    transition: opacity .35s ease, transform .45s cubic-bezier(.2,.9,.3,1.3);
-    transition-delay: var(--d, 0ms);}
+    transition: background-color .3s ease, border-color .3s ease, color .3s ease;}
   .crumb-chip::before{
     content: "";
     width: 8px; height: 8px;
     border-radius: 50%;
     background: var(--chip-c);
     flex: 0 0 auto;}
-  .crumb-sep{
-    color: var(--color-text-muted);
-    opacity: 0;
-    transition: opacity .3s ease;
-    transition-delay: var(--d, 0ms);
-    padding: 0 1px;}
-  .crumb-common, .crumb-hint{ text-transform: none; letter-spacing: normal;}
-  .crumb-common{
-    margin-top: 6px;
-    color: var(--color-tier-species-dim);
-    opacity: 0;
-    transition: opacity .4s ease;
-    transition-delay: var(--d, 0ms);}
-  .crumb-hint{
-    margin-top: 4px;
-    color: var(--color-text-muted);
-    opacity: 0;
-    transition: opacity .4s ease;
-    transition-delay: var(--d, 0ms);}
-  .ladder-crumb.in .crumb-chip{ opacity: 1; transform: none;}
-  .ladder-crumb.in .crumb-sep,
-  .ladder-crumb.in .crumb-common,
-  .ladder-crumb.in .crumb-hint{ opacity: 1;}
+  .crumb-chip.filled{ cursor: pointer;}
+  .crumb-chip.filled:focus-visible{ outline: 2px solid var(--color-accent); outline-offset: 2px;}
+  .crumb-name{ font-family: var(--font-latin); font-style: italic; font-weight: 400; letter-spacing: normal;}
+  .crumb-cname{ font-weight: 600;}
+  .crumb-cname + .crumb-name::before{ content: "·"; margin: 0 6px 0 0; opacity: 0.7; font-style: normal;}
   .crumb-chip.tier-order{ --chip-c: var(--color-tier-order); --chip-bg: var(--color-tier-order-bg); --chip-dim: var(--color-tier-order-dim);}
   .crumb-chip.tier-family{ --chip-c: var(--color-tier-family); --chip-bg: var(--color-tier-family-bg); --chip-dim: var(--color-tier-family-dim);}
   .crumb-chip.tier-genus{ --chip-c: var(--color-tier-genus); --chip-bg: var(--color-tier-genus-bg); --chip-dim: var(--color-tier-genus-dim);}
-  .crumb-name{ font-family: var(--font-latin); font-style: italic; font-weight: 400; letter-spacing: normal;}
-  .crumb-cname{ font-weight: 600;}
-  .crumb-cname + .crumb-name::before{ content: "·"; margin: 0 6px; opacity: 0.7; font-style: normal;}
   .crumb-chip.tier-species{ --chip-c: var(--color-tier-species); --chip-bg: var(--color-tier-species-bg); --chip-dim: var(--color-tier-species-dim);}
   .crumb-chip.tier-none{ --chip-c: var(--color-border); --chip-bg: var(--color-bg-page-alt); --chip-dim: var(--color-text-secondary);}
-  /* horizontal slack so hit-highlight glows aren't clipped while a rung folds */
-  .rung.folding{ clip-path: inset(0 -14px 0 -14px);}
+  /* unfilled rank: grey, dotted outline, rank title only */
+  .crumb-chip.empty{
+    border: 2px dotted var(--color-border);
+    padding: 3px 9px; /* 1px less each side to offset the thicker border, so pill size matches filled ones */
+    background: transparent;
+    color: var(--color-text-muted);
+    cursor: default;}
+  .crumb-chip.empty::before{
+    background: transparent;
+    border: 2px dotted var(--color-border);
+    box-sizing: border-box;}
+  .crumb-rank{ font-weight: 500;}
+  /* guess-path bubbles: where the latest guess sits on this rank, shown to the
+     right of the ladder pill. Red = wrong taxon, green = shared (correct) rank. */
+  .crumb-guess{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    box-sizing: border-box;
+    padding: 4px 10px;               /* same metrics as .crumb-chip */
+    border-radius: 999px;
+    font-size: 15px;
+    line-height: 1.25;
+    font-family: var(--font-latin);
+    font-style: italic;
+    font-weight: 400;
+    border: 1px solid var(--color-danger);
+    color: var(--color-danger);
+    background: color-mix(in srgb, var(--color-danger) 10%, transparent);
+    opacity: 0;
+    transform: translateX(-10px) scale(.9);
+    animation: guessPop .4s cubic-bezier(.2,.9,.3,1.2) forwards;
+    animation-delay: var(--gp-delay, 0ms);}
+  .gl-ico, .crumb-guess::before, .crumb-guess.ok::before{
+    content: "";
+    display: inline-block;
+    flex: 0 0 auto;
+    width: .78em; height: .78em;
+    background: currentColor;
+    -webkit-mask: var(--ico) center / contain no-repeat;
+            mask: var(--ico) center / contain no-repeat;}
+  .gl-ico{ margin-right: .4em; vertical-align: -0.04em;}
+  .gl-ico.x, .crumb-guess::before{ --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.4' stroke-linecap='round'%3E%3Cpath d='M5.5 5.5l13 13M18.5 5.5l-13 13'/%3E%3C/svg%3E");}
+  .gl-ico.ok, .crumb-guess.ok::before{ --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 12.8l5 5L19.5 7'/%3E%3C/svg%3E");}
+  /* shared rank: just a small tick in a circle, coloured by that rank's tier */
+  .crumb-guess.ok{
+    width: 24px; height: 24px;
+    padding: 0;
+    justify-content: center;
+    gap: 0;
+    font-size: 14px;
+    font-style: normal;
+    border-color: var(--gp-c);
+    color: var(--gp-dim);
+    background: var(--gp-bg);}
+  @keyframes guessPop{ to{ opacity: 1; transform: none;} }
   @media (prefers-reduced-motion: reduce){
-    .crumb-chip, .crumb-sep, .crumb-common, .crumb-hint{ transition: none;}
+    .crumb-guess{ animation-duration: .01s; transform: none;}
+  }
+  .feed-clues{
+    display: none;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px 8px;
+    margin-top: 8px;}
+  .feed-clues.show{ display: flex;}
+  .feed.folding + .feed-clues{ display: none;}
+  /* Species-level name clues use the same theme-aware variables as the species pills (.crumb-chip.tier-species) */
+  .clue-item .echo-mark.tier-species{ background: var(--color-tier-species-bg); color: var(--color-tier-species-dim); box-shadow: 0 0 0 1px var(--color-tier-species);}
+  .clue-list{ display: flex; flex-wrap: wrap; gap: 6px 14px; flex: 1 1 100%;}
+  .clue-item{ display: inline-flex; align-items: center; gap: 6px; animation: slidein 0.25s ease;}
+  .clue-item .clue-text{ font-size: var(--fs-caption); color: var(--color-text-muted);}
+  .feed .fb-lines{ display: block; margin-top: 3px;}
+  .feed .fb-line{ display: block;}
+  .feed .fb-line.bad{ color: var(--color-danger); font-weight: 400;}
+  .feed .fb-ok{ font-weight: 400;}
+  .feed .fb-bad{ font-weight: 400; color: var(--color-danger);}
+  .feed .fb-line .cn{ font-weight: 700; color: inherit;}
+  .feed .crumb-guess.ok.gl-badge{ opacity: 1; transform: none; animation: none; vertical-align: middle; margin-left: 2px;}
+  .feed .fb-line em, .feed .fb-ok em, .feed .sci-bit{ font-weight: 400; font-family: var(--font-latin);}
+  .feed .fb-ok.tier-order{ color: var(--color-tier-order);}
+  .feed .fb-ok.tier-family{ color: var(--color-tier-family-text);}
+  .feed .fb-ok.tier-genus{ color: var(--color-tier-genus);}
+  /* Dark appearance: the saturated tier colour is too dim on dark surfaces and differs from the
+     "Correct <rank> - Name" lines, which use the light -dim tone; use that tone here too. */
+  .feed .fb-ok.tier-order{ color: var(--color-tier-order-dim);}
+  .feed .fb-ok.tier-genus{ color: var(--color-tier-genus-dim);}
+  /* Pure yellow text is unreadable on light surfaces: darken it toward gold in
+     light appearance, keep the bright species yellow on dark. */
+  .feed .fb-ok.tier-species{ color: color-mix(in srgb, var(--color-tier-species) 58%, #000);}
+  [data-appearance="dark"] .feed .fb-ok.tier-species{ color: var(--color-tier-species);}
+  .feed .fb-line.good{ color: var(--color-text-primary); font-weight: 400;}
+  .feed .fb-line.good.tier-order{ color: var(--color-tier-order-dim);}
+  .feed .fb-line.good.tier-family{ color: var(--color-tier-family-text);}
+  .feed .fb-line.good.tier-genus{ color: var(--color-tier-genus-dim);}
+  .feed .fb-line.good.tier-species{ color: var(--color-tier-species-dim);}
+  .feed li.has-block{ align-items: baseline;}
+  .feed .fb-line em{ font-style: italic; font-family: var(--font-latin);}
+  @media (prefers-reduced-motion: reduce){
+    .crumb-chip{ transition: none;}
   }
 
   /* ---------- guess log folds away once the round is over ---------- */
@@ -2743,6 +2712,9 @@
     position: absolute; inset: 0; width: 100%; height: 100%;
     object-fit: cover; display: block; opacity: 0;}
   .theme-preview img.on{ opacity: 1;}
+  /* subject sits slightly too low in the default centred crop: show more of the lower part of the photo */
+  .theme-preview img[data-sci="Pharomachrus mocinno"],
+  .theme-preview img[data-sci="Coracias caudatus"]{ object-position: 50% 25%;}
   .theme-preview-label{
     position: absolute; left: 10px; bottom: 10px; z-index: 1;
     background: var(--color-label-badge-bg); backdrop-filter: blur(3px);
@@ -3040,13 +3012,11 @@
   }
 
   /* ---------- type system: one condensed sans for every small label and heading ---------- */
-  .rung .rk-label,
   .region-row label,
   .gamemode-row label,
   .rarity-row label,
   .theme-label,
   .appearance-label{ }
-  .rung .rk-label{ }
   .rarity-row .diff-end{ }
   .diff-label{ }
   .guess-panel h2,
@@ -3084,7 +3054,6 @@
   }
 
   /* ---------- accent: scientific names (always italic) ---------- */
-  .rung .rk-name,
   .reveal-headline .rh-sci,
   .similar-card .sc-label i,
   .tier-grid-label i,
@@ -3101,7 +3070,6 @@
     letter-spacing: normal;
     text-transform: none;
   }
-  .rung .rk-name{ font-size: var(--fs-rank-name); line-height: 1.25; }
   .reveal-headline .rh-sci{ font-size: var(--fs-species-binomial); }
   .similar-card .sc-label i{ font-size: var(--fs-similar-binomial); }
   .pick-cell .pc-label i{ font-size: var(--fs-pick-latin); }
@@ -3114,7 +3082,6 @@
   .err-banner i{ font-size: 0.95em; }
 
   /* ---------- UPPERCASE labels ---------- */
-  .rung .rk-label,
   .reveal-section h3,
   .info-popover-label,
   .pick-head-text .pk-eyebrow,
@@ -3128,7 +3095,6 @@
     letter-spacing: var(--ls-caps);
     text-transform: uppercase;
   }
-  .rung .rk-label{ font-size: var(--fs-rank-label); }
   .reveal-section h3{ font-size: var(--fs-similar-heading); }
   .info-popover-label{ font-size: var(--fs-popover-label); }
   .pick-head-text .pk-eyebrow,
@@ -3192,13 +3158,6 @@
   /* ---------- taxonomic ladder ---------- */
   .best-line{ font-size: var(--fs-best-line); }
   .tier-grid-label{ font-size: var(--fs-small); }
-  .rung .rk-flag{
-    font-size: var(--fs-rank-badge);
-    font-weight: 600;
-    letter-spacing: var(--ls-button);
-    text-transform: uppercase;
-  }
-  .rung .rk-common{ font-size: var(--fs-rank-common); }
 
   /* ---------- reveal card ---------- */
   .reveal-box{ font-size: var(--fs-about); }
@@ -3374,6 +3333,7 @@
           <span class="hint" id="hintText"></span>
         </div>
         <ul class="feed" id="feed"></ul>
+        <div class="feed-clues" id="feedClues" aria-live="polite"><div class="clue-list"></div></div>
       </div>
 
       <div class="card ladder-card">
@@ -3769,7 +3729,7 @@
     if(gazEntriesCache) return gazEntriesCache;
     const out = [];
     GAZ_GROUPS.forEach(g => {
-      out.push({ kind: "group", prio: -1, cc: "", name: g.name, label: g.name, codes_: g.codes,
+      out.push({ kind: "group", prio: 3, cc: "", name: g.name, label: g.name, codes_: g.codes,
         norms: [gazNorm(g.name)].concat(g.aliases.map(gazNorm)), key: g.key });
     });
     GAZ.c.forEach(([cc, name]) => {
@@ -3798,7 +3758,8 @@
   }
 
   // Ranks: exact name > prefix > word-prefix > substring; ties go to
-  // countries, then city areas (biggest first), then divisions.
+  // countries, then city areas (biggest first), then divisions, then
+  // region groups (so "Austra" lists Australia above Oceania/"australasia").
   function searchGazetteer(query, limit){
     const parts = String(query || "").split(",");
     const nq = gazNorm(parts[0]);
@@ -4502,8 +4463,31 @@
     const pre = candidate.audio;
     candidate.audio = null; // single use; a later replay builds a fresh element (HTTP-cached)
     currentAudio = (pre && !pre.error) ? pre : new Audio(candidate.url);
-    currentAudio.loop = true;
-    currentAudio.muted = soundMuted;
+    // Long clips loop indefinitely. Clips under 8 s play 3 times in total
+    // (the original + 2 repeats), with the last play fading out.
+    const audioEl = currentAudio;
+    let playsDone = 0;
+    audioEl.loop = false;
+    audioEl.volume = 1;
+    audioEl.muted = soundMuted;
+    const isShort = () => isFinite(audioEl.duration) && audioEl.duration > 0 && audioEl.duration < 8;
+    audioEl.addEventListener("timeupdate", () => {
+      if(isShort() && playsDone >= 2){
+        const fadeLen = Math.min(1.5, audioEl.duration * 0.5);
+        const remaining = audioEl.duration - audioEl.currentTime;
+        if(remaining < fadeLen) audioEl.volume = Math.max(0, remaining / fadeLen);
+      }
+    });
+    audioEl.addEventListener("ended", () => {
+      playsDone += 1;
+      if(isShort() && playsDone >= 3){
+        audioEl.volume = 1;
+        setSoundButtonState("ready");
+        return;
+      }
+      audioEl.currentTime = 0;
+      audioEl.play().catch(() => setSoundButtonState("ready"));
+    });
     currentAudio.addEventListener("error", () => {
       // This clip failed to load (some aggregated records point at a
       // non-audio landing page rather than a raw file) — try the next
@@ -4603,6 +4587,8 @@
       creditTextHTML: el.creditText.innerHTML,
       creditLinkHref: el.creditLink.href,
       feedHTML: el.feed.innerHTML,
+      cluesHTML: (document.getElementById("feedClues") || {}).innerHTML || "",
+      cluesShown: !!document.getElementById("feedClues") && document.getElementById("feedClues").classList.contains("show"),
       bestLineHTML: el.bestLine.innerHTML,
       revealBoxHTML: el.revealBox.innerHTML,
       revealDetailsShown: el.revealDetails.classList.contains("show"),
@@ -4638,6 +4624,8 @@
     el.creditLink.href = snapshot.creditLinkHref || "#";
     resetFeedFold();
     el.feed.innerHTML = snapshot.feedHTML || "";
+    { const cb = document.getElementById("feedClues");
+      if(cb){ cb.innerHTML = snapshot.cluesHTML || '<div class="clue-list"></div>'; cb.classList.toggle("show", !!snapshot.cluesShown); } }
     el.bestLine.innerHTML = snapshot.bestLineHTML || "";
     el.revealBox.innerHTML = snapshot.revealBoxHTML || "";
     el.revealDetails.classList.toggle("show", !!snapshot.revealDetailsShown);
@@ -4645,7 +4633,6 @@
 
     renderLadder();
     updateLadderReveal(-1);
-    if(state.finished && state.collapsed) collapseLadder(false);
     if(state.finished && state.feedCollapsed) collapseFeed(false);
 
     // Sync the sound button to the restored round's own sound state —
@@ -4773,6 +4760,8 @@
       renderLadder();
       resetFeedFold();
       el.feed.innerHTML = "";
+      { const cb = document.getElementById("feedClues");
+        if(cb){ cb.classList.remove("show"); cb.querySelector(".clue-list").innerHTML = ""; } }
       el.bestLine.textContent = "";
       el.revealDetails.classList.remove("show");
       setLoading(false);
@@ -4849,6 +4838,8 @@
   // photo every time a new bird loads. Only auto-focus where there's a real pointer.
   function focusGuessInput(){
     if(window.matchMedia && matchMedia("(pointer: coarse)").matches) return;
+    // Don't steal focus from the settings panel while it's open (e.g. region box).
+    if(document.documentElement.classList.contains("settings-open")) return;
     el.guessInput.focus();
   }
 
@@ -5107,172 +5098,81 @@
 
   function renderLadder(){
     el.ladder.innerHTML = "";
+    el.ladder.classList.add("crumb-path");
     const infoTip = document.getElementById("ladderInfoTip");
     if(infoTip) infoTip.hidden = true;
-    const oldCrumb = document.getElementById("ladderCrumb");
-    if(oldCrumb) oldCrumb.remove();
+    let depth = 0;
     state.chain.forEach((node, i) => {
       if(LADDER_HIDDEN_RANKS.has(node.rank)) return;
-      const div = document.createElement("div");
-      div.className = "rung";
-      div.dataset.idx = i;
-      div.tabIndex = 0;
-      div.innerHTML = `
-        <div class="rung-marker"><span class="dot"></span><span class="tick"></span></div>
-        <div class="rung-body">
-          <span class="rk-label">${RANK_LABELS[node.rank] || node.rank}</span>
-          <div class="rung-top">
-            <span class="rk-name">- - - - - -</span>
-            <span class="rk-flag">revealed</span>
-          </div>
-          <span class="rk-common"></span>
-        </div>
-      `;
-      el.ladder.appendChild(div);
-      div.addEventListener("mouseenter", () => { if(div.classList.contains("revealed")) scheduleTierGrid(node); });
-      div.addEventListener("mouseleave", () => hideTierGrid());
-      div.addEventListener("focus", () => { if(div.classList.contains("revealed")) showTierGrid(node); });
-      div.addEventListener("blur", () => hideTierGrid());
+      const row = document.createElement("div");
+      row.className = "crumb-row";
+      row.dataset.idx = i;
+      row.style.setProperty("--depth", depth);
+      if(depth > 0){
+        const link = document.createElement("span");
+        link.className = "crumb-link";
+        link.setAttribute("aria-hidden", "true");
+        row.appendChild(link);
+      }
+      depth++;
+      const chip = document.createElement("span");
+      chip.className = "crumb-chip empty";
+      row.appendChild(chip);
+      el.ladder.appendChild(row);
+      // Same photo-grid preview as before; only active once the rank is filled.
+      chip.addEventListener("mouseenter", () => { if(chip.classList.contains("filled")) scheduleTierGrid(node); });
+      chip.addEventListener("mouseleave", () => hideTierGrid());
+      chip.addEventListener("focus", () => { if(chip.classList.contains("filled")) showTierGrid(node); });
+      chip.addEventListener("blur", () => hideTierGrid());
+    });
+    fillLadderChips();
+  }
+
+  function fillLadderChips(){
+    el.ladder.querySelectorAll(".crumb-row").forEach((row) => {
+      const i = Number(row.dataset.idx);
+      const node = state.chain[i];
+      const chip = row.querySelector(".crumb-chip");
+      if(!node || !chip) return;
+      chip.textContent = "";
+      if(i <= state.revealIdx){
+        // Ranks the player actually guessed keep their tier colour; ranks that
+        // were only revealed (Reveal species / give up) get grey pills.
+        const guessed = i <= state.bestIdx;
+        chip.className = "crumb-chip filled tier-" + (guessed ? (rankTierName(node.rank) || "none") : "none");
+        chip.tabIndex = 0;
+        if(node.common){
+          const cm = document.createElement("span");
+          cm.className = "crumb-cname";
+          cm.textContent = node.common;
+          chip.appendChild(cm);
+        }
+        const nm = document.createElement("span");
+        nm.className = "crumb-name";
+        nm.textContent = node.name;
+        chip.appendChild(nm);
+        if(node.id) fetchTaxonPhotoGrid(node.id);
+      }else{
+        chip.className = "crumb-chip empty";
+        chip.removeAttribute("tabindex");
+        const lb = document.createElement("span");
+        lb.className = "crumb-rank";
+        lb.textContent = RANK_LABELS[node.rank] || (node.rank.charAt(0).toUpperCase() + node.rank.slice(1));
+        chip.appendChild(lb);
+      }
     });
   }
 
   function updateLadderReveal(prevRevealIdx){
-    const rungs = el.ladder.querySelectorAll(".rung");
-    rungs.forEach((rung) => {
-      const i = Number(rung.dataset.idx);
-      const node = state.chain[i];
-      if(!node) return;
-      if(i <= state.revealIdx){
-        const guessed = i <= state.bestIdx;
-        rung.classList.add("revealed");
-        rung.classList.toggle("auto", !guessed);
-        rung.classList.toggle("order-hit", guessed && node.rank === "order");
-        rung.classList.toggle("family-hit", guessed && node.rank === "family");
-        rung.classList.toggle("genus-hit", guessed && node.rank === "genus");
-        rung.classList.toggle("species-hit", guessed && node.rank === "species");
-        rung.querySelector(".rk-name").textContent = node.name;
-        rung.querySelector(".rk-common").textContent = node.common ? node.common : "";
-        if(node.id) fetchTaxonPhotoGrid(node.id);
-      }
-    });
+    fillLadderChips();
     const infoTip = document.getElementById("ladderInfoTip");
-    if(infoTip) infoTip.hidden = !el.ladder.querySelector(".rung.revealed");
+    if(infoTip) infoTip.hidden = !el.ladder.querySelector(".crumb-chip.filled");
     if(state.bestIdx >= 0 && state.chain[state.bestIdx] && !LADDER_HIDDEN_RANKS.has(state.chain[state.bestIdx].rank)){
-      const node = state.chain[state.bestIdx];
       el.bestLine.textContent = "";
     } else if(state.bestIdx >= 0){
       el.bestLine.textContent = "That's too broad — try narrowing to order, family, genus, or species.";
     } else {
       el.bestLine.textContent = "";
-    }
-  }
-
-  // ---------- solved: collapse the ladder into a coloured breadcrumb ----------
-  const FOLD_STAGGER = 170;   // ms between successive rungs folding
-  const FOLD_DUR = 480;       // ms for one rung to fold
-  let ladderAnimToken = 0;
-
-  function buildLadderCrumb(){
-    let crumb = document.getElementById("ladderCrumb");
-    if(crumb) crumb.remove();
-    crumb = document.createElement("button");
-    crumb.type = "button";
-    crumb.id = "ladderCrumb";
-    crumb.className = "ladder-crumb";
-    crumb.setAttribute("aria-expanded", "false");
-    crumb.title = "Click to show / hide the full taxonomic ladder";
-    const shown = state.chain.filter(n => !LADDER_HIDDEN_RANKS.has(n.rank));
-    // Ranks the player actually guessed keep their tier colour; ranks that were
-    // only revealed (Reveal species / give up) get grey chips.
-    const path = document.createElement("div");
-    path.className = "crumb-path";
-    shown.forEach((node, i) => {
-      if(i > 0){
-        const sep = document.createElement("span");
-        sep.className = "crumb-sep";
-        sep.textContent = "›";
-        sep.style.setProperty("--d", (i * FOLD_STAGGER - 60) + "ms");
-        path.appendChild(sep);
-      }
-      const chip = document.createElement("span");
-      const guessed = state.chain.indexOf(node) <= state.bestIdx;
-      chip.className = "crumb-chip tier-" + (guessed ? (rankTierName(node.rank) || "none") : "none")
-        + (node.rank === "species" ? " is-species" : "");
-      const nm = document.createElement("span");
-      nm.className = "crumb-name";
-      nm.textContent = node.name;
-      if(node.common){
-        const cm = document.createElement("span");
-        cm.className = "crumb-cname";
-        cm.textContent = node.common;
-        chip.appendChild(cm);
-      }
-      chip.appendChild(nm);
-      chip.style.setProperty("--d", (i * FOLD_STAGGER) + "ms");
-      // Same photo-grid preview as hovering an expanded rung.
-      chip.addEventListener("mouseenter", () => scheduleTierGrid(node));
-      chip.addEventListener("mouseleave", () => hideTierGrid());
-      path.appendChild(chip);
-    });
-    crumb.appendChild(path);
-    crumb.addEventListener("click", () => toggleLadderFold());
-    el.ladder.parentNode.insertBefore(crumb, el.ladder);
-    return crumb;
-  }
-
-  function foldRung(r, delay, animate){
-    r._anim = (r._anim || 0) + 1; // invalidates any pending unfold clean-up
-    r.classList.add("folding");
-    if(!animate){
-      r.style.height = "0px"; r.style.paddingTop = "0px"; r.style.paddingBottom = "0px"; r.style.opacity = "0";
-      return;
-    }
-    r.style.height = r.offsetHeight + "px";
-    r.style.opacity = "1";
-    const t = `${FOLD_DUR}ms cubic-bezier(.4,0,.2,1) ${delay}ms`;
-    r.style.transition = `height ${t}, padding ${t}, opacity ${Math.round(FOLD_DUR*0.8)}ms ease ${delay}ms`;
-    void r.offsetHeight; // commit the starting height
-    r.style.height = "0px"; r.style.paddingTop = "0px"; r.style.paddingBottom = "0px"; r.style.opacity = "0";
-  }
-
-  function unfoldRung(r, delay, animate){
-    const token = r._anim = (r._anim || 0) + 1;
-    const done = () => {
-      if(r._anim !== token) return; // a newer fold/unfold took over mid-animation
-      r.style.cssText = ""; r.classList.remove("folding");
-    };
-    if(!animate){ done(); return; }
-    // Measure the natural height, then animate to it.
-    const startPad = [r.style.paddingTop, r.style.paddingBottom];
-    r.style.transition = "none";
-    r.style.height = ""; r.style.paddingTop = ""; r.style.paddingBottom = "";
-    const target = r.offsetHeight;
-    const padT = getComputedStyle(r).paddingTop, padB = getComputedStyle(r).paddingBottom;
-    r.style.height = "0px"; r.style.paddingTop = "0px"; r.style.paddingBottom = "0px"; r.style.opacity = "0";
-    void r.offsetHeight;
-    const t = `${FOLD_DUR}ms cubic-bezier(.4,0,.2,1) ${delay}ms`;
-    r.style.transition = `height ${t}, padding ${t}, opacity ${FOLD_DUR}ms ease ${delay}ms`;
-    r.style.height = target + "px"; r.style.paddingTop = padT; r.style.paddingBottom = padB; r.style.opacity = "1";
-    setTimeout(done, delay + FOLD_DUR + 60);
-  }
-
-  function collapseLadder(animate){
-    if(!state) return;
-    const token = ++ladderAnimToken;
-    const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if(reduce) animate = false;
-    const crumb = buildLadderCrumb();
-    crumb.classList.add("show");
-    crumb.setAttribute("aria-expanded", "false");
-    const rungs = Array.from(el.ladder.querySelectorAll(".rung"));
-    rungs.forEach((r, i) => foldRung(r, i * FOLD_STAGGER, animate));
-    state.collapsed = true;
-    if(animate){
-      void crumb.offsetHeight;
-      crumb.classList.add("in");
-    }else{
-      crumb.querySelectorAll(".crumb-chip,.crumb-sep").forEach(n => { n.style.transition = "none"; });
-      crumb.classList.add("in");
     }
   }
 
@@ -5344,22 +5244,6 @@
     t.classList.add("show");
     state.feedCollapsed = true;
     foldFeed(animate);
-  }
-
-  function toggleLadderFold(){
-    if(!state) return;
-    const crumb = document.getElementById("ladderCrumb");
-    if(!crumb) return;
-    const rungs = Array.from(el.ladder.querySelectorAll(".rung"));
-    if(state.collapsed){
-      state.collapsed = false;
-      crumb.setAttribute("aria-expanded", "true");
-      rungs.forEach((r, i) => unfoldRung(r, i * 90, true));
-    }else{
-      state.collapsed = true;
-      crumb.setAttribute("aria-expanded", "false");
-      rungs.forEach((r, i) => foldRung(r, i * 90, true));
-    }
   }
 
   // ---------- tier hover: photo grid ----------
@@ -5794,7 +5678,15 @@
       const seen = new Set();
       for(const t of list){
         const scientific = t && t.name;
-        const avi = scientific && AVI_BY_SCIENTIFIC.get(aviScientificKey(scientific));
+        let avi = scientific && AVI_BY_SCIENTIFIC.get(aviScientificKey(scientific));
+        // The game is played at species level, so an alternate name that iNaturalist
+        // attaches to a subspecies (e.g. "Southern Pale-headed Rosella" ->
+        // Platycercus adscitus palliceps) counts as its parent species. Without this
+        // a lone subspecies hit fell through to the genus in lowestCommonAviListTaxon.
+        if(avi && avi.rank !== "species" && avi.rank !== "genus" && /^\S+\s+\S+\s+\S+/.test(avi.scientific)){
+          const parent = AVI_BY_SCIENTIFIC.get(aviScientificKey(avi.scientific.split(/\s+/).slice(0, 2).join(" ")));
+          if(parent && parent.rank === "species") avi = parent;
+        }
         if(avi && !seen.has(avi.scientific)){
           seen.add(avi.scientific);
           out.push(avi);
@@ -5898,6 +5790,22 @@
       // to an order's English name awards that order.
       const orderHit = await aviListOrderByEnglishName(cleaned);
       if(orderHit) taxonomicAward = aviListPseudoTaxon(orderHit);
+      else if(familyGroups.length > 1){
+        // A group word shared by several families (e.g. "plover": Plovers and
+        // Lapwings, Egyptian Plover, Magellanic Plover). Award the one that
+        // contains the answer if it is among them; otherwise, if they all sit
+        // in one order, award that order rather than returning nothing.
+        const ansFam = state && state.chain.find(n => n.rank === "family");
+        const hitFam = ansFam && familyGroups.find(f => sameCanonicalName(f.scientific || "", ansFam.name || "", "scientific"));
+        if(hitFam) taxonomicAward = aviListPseudoTaxon(hitFam);
+        else{
+          const orders = new Set(familyGroups.map(f => f.order).filter(Boolean));
+          if(orders.size === 1){
+            const ordRow = AVI_LIST.find(t => t.rank === "order" && t.scientific === [...orders][0]);
+            if(ordRow) taxonomicAward = aviListPseudoTaxon(ordRow);
+          }
+        }
+      }
     }
 
     // Typo tolerance: a single unambiguous near-miss of an AviList name
@@ -6006,15 +5914,16 @@
   }
 
   function feedbackFor(idx, exactSpecies){
-    if(idx < 0) return { text:"Not even the same order.", cls:"s-none" };
+    if(idx < 0) return { text:`<span class="fb-bad"><span class="gl-ico x"></span>Not even the same order.</span>`, cls:"s-none" };
     const node = state.chain[idx];
     const rank = node ? node.rank : RANKS[idx];
-    if(rank === "species") return exactSpecies
-      ? { text:"Exact species.", cls:"s-100" }
-      : { text:"Correct species.", cls:"s-100" };
-    if(rank === "genus") return { text:"Correct genus.", cls:"s-genus" };
-    if(rank === "family") return { text:"Correct family.", cls:"s-hi" };
-    if(rank === "order") return { text:"Correct order.", cls:"s-mid" };
+    const ok = (tier, label) => `<span class="fb-ok tier-${tier}"><span class="gl-ico ok"></span>${label}</span>`;
+    if(rank === "species") return {
+      text: `<span class="crumb-guess ok gl-badge" role="img" aria-label="Correct species" title="Correct species" style="--gp-c:var(--color-tier-species);--gp-dim:var(--color-tier-species-dim);--gp-bg:var(--color-tier-species-bg)"></span>`,
+      cls:"s-100", noSep: true };
+    if(rank === "genus") return { text: ok("genus", "Correct genus."), cls:"s-genus" };
+    if(rank === "family") return { text: ok("family", "Correct family."), cls:"s-hi" };
+    if(rank === "order") return { text: ok("order", "Correct order."), cls:"s-mid" };
     if(rank === "class") return { text:"Correct class only.", cls:"s-lo" };
     return { text:"Barely related.", cls:"s-lo" };
   }
@@ -6068,18 +5977,39 @@
     return null;
   }
 
+  // Every query word (as typed) that appears in the target node's common names.
+  function findSharedNameWords(query, targetNode){
+    if(!targetNode) return [];
+    const qRaw = tokenize(query).filter(w => w.length > 2);
+    const names = [
+      ...(targetNode.common ? [targetNode.common] : []),
+      ...(Array.isArray(targetNode.commonNames) ? targetNode.commonNames : [])
+    ].filter(Boolean);
+    // Show each word as it appears in the actual name (singular), not as typed
+    // (a guess of "friarbirds" should clue "friarbird", not imply a plural name).
+    const nameWord = new Map();
+    names.flatMap(n => tokenize(n)).forEach(w => { const k = normalizeToken(w); if(!nameWord.has(k)) nameWord.set(k, w); });
+    const out = [];
+    qRaw.forEach(w => { const shown = nameWord.get(normalizeToken(w)); if(shown && !out.includes(shown)) out.push(shown); });
+    return out;
+  }
+
   function findSharedNameWord(query, targetNode){
     if(!targetNode) return null;
-    const qWords = tokenize(query).filter(w => w.length > 2).map(normalizeToken);
+    const qRaw = tokenize(query).filter(w => w.length > 2);
+    const qWords = qRaw.map(normalizeToken);
     if(!qWords.length) return null;
     const targetNames = [
       ...(targetNode.common ? [targetNode.common] : []),
       ...(Array.isArray(targetNode.commonNames) ? targetNode.commonNames : [])
     ].filter(Boolean);
     const targetWords = targetNames.flatMap(name => tokenize(name));
-    const targetSet = new Set(targetWords.map(normalizeToken));
+    const targetWordByKey = new Map();
+    targetWords.forEach(w => { const k = normalizeToken(w); if(!targetWordByKey.has(k)) targetWordByKey.set(k, w); });
     for(let i = 0; i < qWords.length; i++){
-      if(targetSet.has(qWords[i])) return qWords[i];
+      // Show the word as it appears in the actual name, so a plural guess
+      // ("friarbirds") doesn't imply the name itself is plural.
+      if(targetWordByKey.has(qWords[i])) return targetWordByKey.get(qWords[i]);
     }
     return null;
   }
@@ -6131,6 +6061,107 @@
     return null;
   }
 
+  // Where a guess diverges from the answer: the guess's own lineage (order >
+  // family > genus > species) below the deepest shared rank are "wrong" nodes
+  // (deepest first); the shared node is the correct one.
+  const GUESS_PATH_RANKS = ["order", "family", "genus", "species"];
+  function guessLineage(g){
+    if(!g) return [];
+    let list = [];
+    if(g._aviList && g._avi){
+      const a = g._avi;
+      const genus = a.rank === "genus" ? a.scientific : (a.scientific || "").split(/\s+/)[0];
+      let orderCommon = null;
+      if(aviOrderNameMap) for(const row of aviOrderNameMap.values()){ if(row.scientific === a.order){ orderCommon = row.common; break; } }
+      list = [{ rank: "order", name: a.order, common: orderCommon }, { rank: "family", name: a.family, common: a.familyEnglish || null }, { rank: "genus", name: genus }];
+      if(a.rank === "species" || a.rank === "subspecies")
+        list.push({ rank: "species", name: (a.scientific || "").split(/\s+/).slice(0, 2).join(" "), common: a.rank === "species" ? (a.common || null) : null });
+      const top = a.rank === "subspecies" ? "species" : a.rank;
+      const cut = GUESS_PATH_RANKS.indexOf(top);
+      if(cut >= 0) list = list.filter(n => GUESS_PATH_RANKS.indexOf(n.rank) <= cut);
+    }else{
+      list = (Array.isArray(g.ancestors) ? g.ancestors : []).concat([g])
+        .map(t => ({ rank: t.rank, name: t.name, common: t.preferred_common_name || null }));
+    }
+    return list.filter(n => n.name && GUESS_PATH_RANKS.indexOf(n.rank) >= 0);
+  }
+
+  function guessPathInfo(guessTaxon, idx){
+    if(!guessTaxon || !state || idx >= state.chain.length - 1) return null;
+    let matchNode = idx >= 0 ? state.chain[idx] : null;
+    if(matchNode && LADDER_HIDDEN_RANKS.has(matchNode.rank)) matchNode = null; // too broad to tick
+    const wrong = [];
+    guessLineage(guessTaxon).forEach(n => {
+      const ci = state.chain.findIndex(c => c.rank === n.rank);
+      if(ci > idx) wrong.push({ chainIdx: ci, rank: n.rank, name: n.name, common: n.common || null });
+    });
+    if(!wrong.length) return null;
+    wrong.sort((a, b) => b.chainIdx - a.chainIdx); // deepest first
+    return { wrong, match: matchNode ? { chainIdx: idx, rank: matchNode.rank, name: matchNode.name, common: matchNode.common || null } : null };
+  }
+
+  function clearGuessPath(){
+    el.ladder.querySelectorAll(".crumb-guess").forEach(n => n.remove());
+  }
+
+  // Animated trail of bubbles to the right of the ladder pills: red for each
+  // wrong rank of the guess, then green on the rank it shares with the answer.
+  const GUESS_PATH_STEP = 380;
+  function showGuessPath(info){
+    clearGuessPath();
+    if(!info) return 0;
+    const steps = info.wrong.map(w => ({ ...w, ok: false })).concat(info.match ? [{ ...info.match, ok: true }] : []);
+    let n = 0;
+    steps.forEach(st => {
+      const row = el.ladder.querySelector(`.crumb-row[data-idx="${st.chainIdx}"]`);
+      if(!row) return;
+      const b = document.createElement("span");
+      b.className = "crumb-guess" + (st.ok ? " ok" : "");
+      if(st.ok){
+        const t = rankTierName(st.rank) || "species";
+        b.style.setProperty("--gp-c", `var(--color-tier-${t})`);
+        b.style.setProperty("--gp-dim", `var(--color-tier-${t}-dim)`);
+        b.style.setProperty("--gp-bg", `var(--color-tier-${t}-bg)`);
+        b.setAttribute("aria-label", "Shared " + (RANK_LABELS[st.rank] || st.rank).toLowerCase());
+      }else{
+        b.textContent = st.name;
+      }
+      b.style.setProperty("--gp-delay", (n * GUESS_PATH_STEP) + "ms");
+      b.title = (st.ok ? "Shared " : "Not ") + (RANK_LABELS[st.rank] || st.rank).toLowerCase();
+      row.appendChild(b);
+      n++;
+    });
+    return n * GUESS_PATH_STEP;
+  }
+
+  // One compact chip per distinct word (keyed by the word alone); the full
+  // sentence only lives in the tooltip.
+  function addClue(key, tierCls, html){
+    const box = document.getElementById("feedClues");
+    if(!box) return;
+    const list = box.querySelector(".clue-list");
+    const tmp = document.createElement("div");
+    tmp.innerHTML = html;
+    const mark = tmp.querySelector("mark");
+    if(!mark) return;
+    const word = normalizeToken(mark.textContent.trim().toLowerCase()) || mark.textContent.trim().toLowerCase();
+    if(!word || Array.from(list.children).some(c => c.dataset.key === word)) return;
+    const full = tmp.textContent.trim();
+    // Context text sits next to the highlighted word (before it: "The species name
+    // contains"; the mark itself stays the coloured chip). Tooltip keeps the full sentence.
+    const lead = document.createElement("span");
+    lead.className = "clue-text";
+    lead.textContent = full.slice(0, full.lastIndexOf(mark.textContent)).trim();
+    const item = document.createElement("span");
+    item.className = "clue-item";
+    item.dataset.key = word;
+    item.title = full;
+    item.appendChild(lead);
+    item.appendChild(mark);
+    list.appendChild(item);
+    box.classList.add("show");
+  }
+
   function addFeedItem(query, guessTaxon, idx){
     const li = document.createElement("li");
     const isExactSpecies = guessTaxon && idx === state.chain.length - 1 &&
@@ -6139,65 +6170,84 @@
         : guessTaxon.id === state.detail.id);
     let fb = feedbackFor(idx, isExactSpecies);
     let hasEcho = false;
+    const pathInfo = isExactSpecies ? null : guessPathInfo(guessTaxon, idx);
+    if(pathInfo && pathInfo.match){
+      const own = pathInfo.wrong[0]; // deepest wrong rank = the guess itself
+      const lab = r => (RANK_LABELS[r] || r).toLowerCase();
+      // Common name first, scientific name after in brackets (italic); scientific only if no common name.
+      const nameBit = n => n.common && n.common.toLowerCase() !== String(n.name).toLowerCase()
+        ? `<b class="cn">${escapeHtml(n.common)}</b> <span class="sci-bit">(<em>${escapeHtml(n.name)}</em>)</span>`
+        : `<em>${escapeHtml(n.name)}</em>`;
+      fb = {
+        text: `<span class="fb-lines"><span class="fb-line bad"><span class="gl-ico x"></span>Wrong ${lab(own.rank)} - not ${nameBit(own)}</span><span class="fb-line good tier-${rankTierName(pathInfo.match.rank) || "species"}"><span class="gl-ico ok"></span>Correct ${lab(pathInfo.match.rank)} - ${nameBit(pathInfo.match)}</span></span>`,
+        cls: fb.cls, block: true
+      };
+    }
 
     // Name Match is an independent signal from the taxonomic award. This is
     // essential for alternate names: a broad group term may correctly award
     // a family while the same word is also an accepted/common name of the
     // answer species.
+    // Name-match clues are no longer repeated per guess: each is pinned once in
+    // the clue strip under the log (addClue de-duplicates).
+    const clueRank = r => (RANK_LABELS[r] || r || "").toLowerCase();
     if(guessTaxon && guessTaxon._nameMatch){
       const nm = guessTaxon._nameMatch;
-      hasEcho = true;
-      const tierCls = " tier-species";
       const nameLabel = nm.word || nm.taxon.common || nm.taxon.scientific;
-      const prefix = fb.text;
-      fb = {
-        text: `${prefix}<div class="echo-line"><span class="echo-badge${tierCls}">🔎 Name match</span>Also matches <mark class="echo-mark${tierCls}">${nameLabel}</mark>.</div>`,
-        cls: fb.cls
-      };
+      if(!isExactSpecies){
+        // If the word is simply part of the species' own name ("corella" in
+        // "Little Corella"), say that; "Also known as" is only for true aliases.
+        const ownWord = findSharedNameWord(query, state.chain[state.chain.length - 1]);
+        if(ownWord) addClue("species|" + ownWord, "tier-species", `The species name contains <mark class="echo-mark tier-species">${ownWord}</mark>`);
+        else addClue("alias|" + nameLabel, "tier-species", `Also known as <mark class="echo-mark tier-species">${nameLabel}</mark>`);
+      }
     } else if(idx < 0){
       const echo = findNameEcho(query, state.chain);
       if(echo){
-        hasEcho = true;
         const tier = rankTierName(echo.node.rank);
         const tierCls = tier ? ` tier-${tier}` : "";
-        fb = {
-          text: `<div class="echo-line"><span class="echo-badge${tierCls}">🔎 Name match</span>Not a taxonomic match — but it shares <mark class="echo-mark${tierCls}">${echo.word}</mark> with its ${RANK_LABELS[echo.node.rank] || echo.node.rank}.</div>`,
-          cls: "s-none"
-        };
+        addClue("rank|" + echo.node.rank + "|" + echo.word, tierCls.trim(), `The ${clueRank(echo.node.rank)} name contains <mark class="echo-mark${tierCls}">${echo.word}</mark>`);
+      } else {
+        // Multi-word guess whose words don't all sit in one name (e.g. "nankeen
+        // night heron" vs Nankeen Kestrel): clue each word that matches a name
+        // in the answer's chain, deepest rank first.
+        for(let i = state.chain.length - 1; i >= 0; i--){
+          const node = state.chain[i];
+          const tier = rankTierName(node.rank);
+          const tierCls = tier ? ` tier-${tier}` : "";
+          findSharedNameWords(query, node).forEach(w => {
+            addClue("rank|" + node.rank + "|" + w, tierCls.trim(), `The ${clueRank(node.rank)} name contains <mark class="echo-mark${tierCls}">${w}</mark>`);
+          });
+        }
       }
-    } else if(!isExactSpecies && !hasEcho){
+    } else if(!isExactSpecies){
       const speciesNode = state.chain[state.chain.length - 1];
       const sharedWord = findSharedNameWord(query, speciesNode);
       if(sharedWord){
-        hasEcho = true;
-        fb = { text: `${fb.text}<div class="echo-line"><span class="echo-badge tier-species">🔎 Name match</span>Also matches <mark class="echo-mark tier-species">${sharedWord}</mark> in the answer name.</div>`, cls: fb.cls };
+        addClue("species|" + sharedWord, "tier-species", `The species name contains <mark class="echo-mark tier-species">${sharedWord}</mark>`);
       } else {
-      const overlapWord = findSpeciesWordOverlap(query, speciesNode, state.chain[idx]);
-      if(overlapWord){
-        hasEcho = true;
-        fb = { text: `${fb.text}<div class="echo-line"><span class="echo-badge tier-species">🔎 Name match</span>Also close — the species name echoes <mark class="echo-mark tier-species">${overlapWord}</mark>.</div>`, cls: fb.cls };
-      } else {
-        // A genus/family can itself carry a meaningful group common name.
-        // When that group name produced the taxonomic award (e.g.
-        // "scaup" -> Aythya, whose common name is "Scaups, Pochards, and
-        // Allies"), retain the Name Match indicator alongside the award.
-        const groupEcho = findNameEcho(query, state.chain);
-        const groupNode = groupEcho && groupEcho.node;
-        const groupTaxon = groupNode ? chainNodeAsTaxon(groupNode) : null;
-        const isExactGroupName = groupTaxon && exactNameKind(query, groupTaxon);
-        if(groupNode && groupNode.id === guessTaxon.id && !isExactGroupName){
-          hasEcho = true;
-          const tier = rankTierName(groupNode.rank);
-          const tierCls = tier ? ` tier-${tier}` : "";
-          fb = { text: `${fb.text}<div class="echo-line"><span class="echo-badge${tierCls}">🔎 Name match</span>Also matches the ${RANK_LABELS[groupNode.rank] || groupNode.rank} name <mark class="echo-mark${tierCls}">${groupEcho.word}</mark>.</div>`, cls: fb.cls };
+        const overlapWord = findSpeciesWordOverlap(query, speciesNode, state.chain[idx]);
+        if(overlapWord){
+          addClue("echo|" + overlapWord, "tier-species", `The species name has a word like <mark class="echo-mark tier-species">${overlapWord}</mark>`);
+        } else {
+          // A genus/family can itself carry a meaningful group common name
+          // (e.g. "scaup" -> Aythya, "Scaups, Pochards, and Allies").
+          const groupEcho = findNameEcho(query, state.chain);
+          const groupNode = groupEcho && groupEcho.node;
+          const groupTaxon = groupNode ? chainNodeAsTaxon(groupNode) : null;
+          const isExactGroupName = groupTaxon && exactNameKind(query, groupTaxon);
+          if(groupNode && groupNode.id === guessTaxon.id && !isExactGroupName){
+            const tier = rankTierName(groupNode.rank);
+            const tierCls = tier ? ` tier-${tier}` : "";
+            addClue("rank|" + groupNode.rank + "|" + groupEcho.word, tierCls.trim(), `The ${clueRank(groupNode.rank)} name contains <mark class="echo-mark${tierCls}">${groupEcho.word}</mark>`);
+          }
         }
       }
-      }
     }
-    li.className = fb.cls + (hasEcho ? " has-echo" : "");
+    li.className = fb.cls + (fb.block ? " has-block" : "");
     const commonBit = guessTaxon
-      ? `→ <b>${guessTaxon.preferred_common_name || guessTaxon.name}</b> <i>(${guessTaxon.name})</i> · ${fb.text}`
-      : `→ no matching taxon found, try a different name${hasEcho ? fb.text : ""}`;
+      ? `→ <b>${guessTaxon.preferred_common_name || guessTaxon.name}</b> <i>(${guessTaxon.name})</i>${fb.block ? "" : (fb.noSep ? " " : " · ")}${fb.text}`
+      : `→ no matching taxon found, try a different name`;
     li.innerHTML = `<span class="fq">"${query}"</span><span class="fm">${commonBit}</span>`;
     el.feed.prepend(li);
   }
@@ -6212,6 +6262,7 @@
     try{
       const guessTaxon = await resolveGuess(query);
       const prevRevealIdx = state.revealIdx;
+      const prevBestIdx = state.bestIdx;
       let idx = -1;
       if(guessTaxon){
         idx = computeMatchIdx(state.chain, guessTaxon);
@@ -6222,7 +6273,14 @@
         state.revealIdx = idx;
       }
       addFeedItem(query, guessTaxon, idx);
-      updateLadderReveal(prevRevealIdx);
+      const trailInfo = guessPathInfo(guessTaxon, idx);
+      const trailMs = guessTaxon ? showGuessPath(trailInfo) : 0;
+      if(trailMs && idx > prevBestIdx){
+        // let the red trail play out, then fill the newly-correct rank in
+        setTimeout(() => { if(state && !state.finished) updateLadderReveal(prevRevealIdx); }, trailMs);
+      }else{
+        updateLadderReveal(prevRevealIdx);
+      }
 
       const isSpeciesMatch = idx === state.chain.length - 1;
       if(isSpeciesMatch){
@@ -6237,7 +6295,7 @@
         el.guessBtn.disabled = false;
         el.guessInput.disabled = false;
         el.pickBtn.disabled = false;
-        el.guessInput.focus();
+        if(!document.documentElement.classList.contains("settings-open")) el.guessInput.focus();
       }
     }
   }
@@ -6552,38 +6610,32 @@
     // Leaflet's initial size read can be stale — fix it up a beat later.
     setTimeout(() => { if(revealMapInstance === map) map.invalidateSize(); }, 80);
 
-    // Fill runs desaturated at the outer edge of a cluster up to a vivid,
-    // fully-saturated core — regardless of how muted the theme's own
-    // accent is — plus a saturated complementary-hue contour ring right
-    // at the boundary between "some density" and "none", so each blob
-    // reads as a defined shape with an outline rather than a soft haze.
-    const edgeTone = saturateHex(accent, 35, 88);
-    const coreTone = saturateHex(accent, 92, 46);
-    const contourTone = complementaryHex(accent, 90, 52);
+    // One hue (the theme accent): faint and desaturated at the outer edge of
+    // a cluster, ramping smoothly up to the most saturated tone at the
+    // densest point, outlined by a hairline in the core tone.
+    const edgeTone = saturateHex(accent, 62, 72);
+    const midTone = saturateHex(accent, 85, 54);
+    const coreTone = saturateHex(accent, 100, 44);
     const heatOptions = {
       radius: 11,
       blur: 26,
       maxZoom: 6,
-      minOpacity: 0.05,
+      minOpacity: 0.12,
       // `max` sets the density value that counts as "fully saturated".
-      // Leaflet.heat's default (1.0) means a modest cluster of nearby
-      // points already reads as maximum intensity, which is what was
-      // flattening dense areas into one opaque blob. Raising it forces
-      // more points to accumulate before a cell tops out, so the shading
-      // stays gradated instead of clipping to a solid color early.
-      max: 3.5,
+      // Raising it above Leaflet.heat's default forces more points to
+      // accumulate before a cell tops out, so shading stays gradated.
+      max: 2.5,
       gradient: {
-        0.001: hexToRgba(contourTone, 0),
-        0.09: hexToRgba(contourTone, 0),
-        // Contour ring: a narrow spike right at the cluster's edge.
-        0.12: hexToRgba(contourTone, 0.75),
-        0.16: hexToRgba(contourTone, 0.1),
-        // Fill: desaturated just inside the ring, ramping up to a
-        // fully saturated core at the densest point.
-        0.22: hexToRgba(edgeTone, 0.16),
-        0.5: hexToRgba(accent, 0.34),
-        0.8: hexToRgba(coreTone, 0.5),
-        1: hexToRgba(coreTone, 0.65),
+        0.001: hexToRgba(coreTone, 0),
+        0.085: hexToRgba(coreTone, 0),
+        // Hairline border: a very narrow spike at the cluster's edge, in
+        // the same saturated tone as the core.
+        0.1: hexToRgba(coreTone, 0.85),
+        0.115: hexToRgba(edgeTone, 0.32),
+        0.35: hexToRgba(edgeTone, 0.52),
+        0.65: hexToRgba(midTone, 0.7),
+        0.9: hexToRgba(coreTone, 0.82),
+        1: hexToRgba(coreTone, 0.9),
       },
     };
 
@@ -6715,6 +6767,7 @@
   }
 
   function finishRound(solved){
+    clearGuessPath();
     if(!state || state.finished) return;
     state.finished = true;
     state.solved = !!solved;
@@ -6727,13 +6780,11 @@
     el.revealDetails.classList.add("show");
     renderRevealDetails(state, solved);
 
-    // Correct species: let the fully lit ladder register, then fold it up
-    // into the coloured Order › Family › Genus › Species breadcrumb.
+    // Round over: let the fully lit ladder register, then fold the guess log away.
     {
       const roundState = state;
       setTimeout(() => {
         if(state === roundState && state.finished){
-          if(!state.collapsed) collapseLadder(true);
           if(!state.feedCollapsed) collapseFeed(true);
         }
       }, 1100);
@@ -7511,7 +7562,13 @@
     history.replaceState(null, "", url);
   }
 
+  let regionApplying = false;
   async function applyRegionEntry(entry){
+    regionApplying = true;
+    try{ await applyRegionEntryInner(entry); }
+    finally{ setTimeout(() => { regionApplying = false; }, 0); }
+  }
+  async function applyRegionEntryInner(entry){
     closeRegionSuggest();
     el.regionInput.disabled = true;
     setRegionError("");
@@ -7558,6 +7615,7 @@
     el.regionInput.disabled = false;
     updateRegionChip();
     syncRegionUrl();
+    document.dispatchEvent(new CustomEvent("region-selected")); // closes the settings sheet
     loadNewRound();
   }
 
@@ -7566,6 +7624,7 @@
   // Typed text committed without picking from the dropdown (blur / Enter):
   // use the best gazetteer match.
   async function onRegionChange(){
+    if(regionApplying) return; // a dropdown pick is already being applied
     const val = el.regionInput.value.trim();
     closeRegionSuggest();
     if(val === committedRegionValue) return; // already applied (e.g. via a dropdown pick) or unchanged
@@ -7580,6 +7639,7 @@
       committedRegionPlace = null;
       updateRegionChip();
       syncRegionUrl();
+      document.dispatchEvent(new CustomEvent("region-selected"));
       loadNewRound();
       return;
     }
@@ -7680,6 +7740,10 @@
   // non-focusable <li> doesn't itself move focus off the input — so this
   // fires, and closes/commits, without the blur-driven onRegionChange path
   // racing it.
+  el.regionSuggest.addEventListener("mousemove", e => {
+    const li = e.target.closest(".region-suggest-item");
+    if(li && Number(li.dataset.idx) !== regionSuggestActiveIdx) highlightRegionSuggest(Number(li.dataset.idx));
+  });
   el.regionSuggest.addEventListener("mousedown", e => {
     const li = e.target.closest(".region-suggest-item");
     if(!li) return;
@@ -7871,7 +7935,7 @@
   function loadBird(sci){
     if (birds[sci]) return birds[sci].ready;
     var img = document.createElement('img');
-    img.alt = ''; img.decoding = 'async';
+    img.alt = ''; img.decoding = 'async'; img.dataset.sci = sci;
     var rec = birds[sci] = { img: img, ok: false };
     rec.ready = fetch('https://api.inaturalist.org/v1/taxa?rank=species&per_page=5&q=' + encodeURIComponent(sci))
       .then(function(r){ return r.json(); })
@@ -7963,13 +8027,18 @@
   var hcMark = document.createComment("header-controls");
   var osrMark = document.createComment("obs-settings-row");
   var moved = false;
+  function finePointer(){ return !window.matchMedia || window.matchMedia("(hover: hover) and (pointer: fine)").matches; }
 
   function open(){
     root.classList.add("open");
     root.setAttribute("aria-hidden", "false");
     btn.setAttribute("aria-expanded", "true");
     document.documentElement.classList.add("settings-open");
-    sheet.focus({ preventScroll: true }); // focus the sheet, not an input: no surprise keyboard
+    // Desktop (precise pointer): jump to the region box. Touch: focus the sheet
+    // instead so no on-screen keyboard pops up unexpectedly.
+    var ri = document.getElementById("regionInput");
+    if(finePointer() && ri && !ri.disabled) ri.focus({ preventScroll: true });
+    else sheet.focus({ preventScroll: true });
   }
   function close(){
     if(!root.classList.contains("open")) return;
@@ -7979,6 +8048,9 @@
     document.documentElement.classList.remove("settings-open");
     var a = document.activeElement;
     if(a && sheet.contains(a)) a.blur(); // dismiss any open keyboard / region suggestions
+    // Hand focus back to the guess box (Done, X, Escape or click-outside all land here).
+    var gi = document.getElementById("guessInput");
+    if(finePointer() && gi && !gi.disabled) gi.focus({ preventScroll: true });
   }
   function toSheet(){
     if(moved) return;
@@ -7994,6 +8066,8 @@
   document.getElementById("settingsDone").addEventListener("click", close);
   document.getElementById("settingsScrim").addEventListener("click", close);
   document.addEventListener("keydown", function(e){ if(e.key === "Escape") close(); });
+  // Picking a region (dropdown, Enter, or clearing back to Everywhere) closes the sheet.
+  document.addEventListener("region-selected", close);
 
   toSheet();
 })();
